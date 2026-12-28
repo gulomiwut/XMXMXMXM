@@ -1,4 +1,4 @@
-/* ManFin SmartBook 3.0 — shared, deterministic inventory and receivable engine. */
+/* ManFin SmartBook 3.0 ;  shared, deterministic inventory and receivable engine. */
 (function(g){
 'use strict';
 const sale=['sale_cash','sale_credit'],purchase=['purchase_inventory_cash','purchase_inventory_credit'],returns=['return_cash','return_credit'];
