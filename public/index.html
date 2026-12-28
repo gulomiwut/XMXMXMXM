@@ -841,7 +841,11 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
 </style>
 <style>
 .v3-metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px;margin:18px 0}.v3-metric{padding:20px;background:linear-gradient(145deg,#fff,#ecf6f0);border:1px solid #d6e8dc;border-radius:16px;box-shadow:0 6px 20px #183c2710;min-width:0}.v3-metric span,.v3-metric small{display:block;color:#526a5b;font-size:12px}.v3-metric b{display:block;font-size:clamp(19px,2vw,27px);margin:8px 0;overflow-wrap:anywhere;color:#126342}.v3-panel{margin-top:16px}.v3-panel .panel-heading{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}.v3-panel table{min-width:650px}.v3-panel input,.v3-panel select{max-width:270px}.v3-sub{display:block;color:#687a70;font-size:12px;margin-top:4px}.v3-status{display:inline-block;padding:4px 9px;border-radius:8px;background:#e7f4ea;color:#226449;font-size:12px;white-space:normal}.v3-status.warn{background:#fff0c7;color:#785000}.v3-status.danger{background:#fce5e5;color:#9a3333}.v3-status.muted{background:#eef1ef;color:#52635c}.v3-buttons{display:flex;flex-wrap:wrap;gap:4px}.v3-small{font-size:12px;padding:7px 9px}.v3-note{font-size:13px;color:#496454;padding:12px;background:#eef7f1;border-radius:10px}.v3-alert{width:100%;border:1px solid #ccdbaa;background:#fff8df;color:#5b4b13;padding:14px;margin:10px 0;border-radius:12px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;cursor:pointer}.v3-alert span{font-size:13px}#v3DueBadge:not(:empty){background:#f4dfa0;color:#694e00;border-radius:12px;padding:2px 8px;font-size:11px}#v3ProductModal{max-width:min(620px,95vw);max-height:90vh;overflow-y:auto}#v3ProductModal form{padding:20px}#v3ProductModal .form-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}#v3ProductModal input{width:100%}@media(max-width:550px){.v3-metrics{grid-template-columns:repeat(2,minmax(0,1fr))}.v3-metric{padding:13px}#v3ProductModal .form-grid{grid-template-columns:1fr}.v3-panel input,.v3-panel select{max-width:100%}}
-</style></head>
+</style>
+<style>
+.v3-advanced {margin:12px 0;border:1px solid #cfe4d7;border-radius:12px;padding:11px 13px;color:#315e48}.v3-advanced summary{cursor:pointer;font-weight:700;font-size:13px}.v3-advanced[open] summary{margin-bottom:12px}.v3-stock-box{border:1px solid #d7e7dd;background:#f6fbf7;border-radius:14px;padding:14px;margin:14px 0}.v3-stock-box h3{font-size:15px;color:#174d35;margin:0 0 10px}.v3-stock-box .form-grid{margin-top:12px}.v3-stock-box label{margin:0}.v3-stock-box select{width:100%}.v3-note{line-height:1.5;margin:10px 0 0}.v3-calc{background:#eaf7ef;border:1px solid #cee8d7;border-radius:12px;padding:12px 14px;color:#164b34;font-size:13px;line-height:1.5;margin-top:10px}.v3-calc b{font-size:15px}.v3-calc .v3-calc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(125px,1fr));gap:12px}.v3-calc .v3-calc-grid div span{display:block;font-size:12px;color:#426357}.v3-calc .v3-loss{color:#a82525}.v3-form-error{background:#fff0ed;color:#9b2828;border:1px solid #f0c5bf;border-radius:9px;padding:11px 13px;font-size:13px;line-height:1.5;margin:10px 0}.v3-calc.warning{background:#fff7e3;border-color:#edd48a;color:#79520a}.v3-stock-box .hidden,.v3-calc.hidden,.v3-form-error.hidden{display:none!important}#v3ProductModal{width:min(760px,calc(100vw - 24px));max-height:90dvh;overflow:auto}#v3ProductModal input,#v3ProductModal select{min-width:0}#v3ProductModal .v3-sub{font-size:11px;font-weight:400;line-height:1.4}#v3ProductModal .modal-header{align-items:flex-start}@media(max-width:560px){#v3ProductModal .form-grid{grid-template-columns:1fr}.v3-stock-box{padding:11px}#v3ProductModal .modal-header h2{font-size:21px}}
+</style>
+<style>.v3-stock-box #v3StockPackFields,#v3TxPackFields{padding:10px;background:#f1f8f3;border:1px solid #d3e7da;border-radius:10px;margin-top:0}#v3TxPackFields.hidden,#v3StockPackFields.hidden{display:none!important}#v3OpeningQty[readonly],#v3TxQuantity[readonly],#v3OpeningUnitCost[readonly],#v3TxUnitPrice[readonly]{background:#eef6f0;color:#135e40;font-weight:700} @media(max-width:560px){#v3TxPackFields,#v3StockPackFields{grid-template-columns:1fr}}</style></head>
 <body>
 
   <section id="cinematicIntro" class="cinematic-screen hidden" role="dialog" aria-modal="true" aria-labelledby="cinematicTitle" aria-hidden="true">
@@ -960,7 +964,7 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
       <nav class="main-nav" aria-label="Navigasi utama">
         <button class="nav-link active" data-view="dashboard"><span class="nav-icon"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg></span>Dashboard</button>
         <button class="nav-link" data-view="transactions"><span class="nav-icon"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16m-4-4 4 4-4 4M20 17H4m4-4-4 4 4 4"/></svg></span>Transaksi</button>
-        <button class="nav-link" data-view="inventory"><span class="nav-icon">▦</span>Produk &amp; stok</button><button class="nav-link" data-view="billing"><span class="nav-icon">▤</span>Invoice &amp; tempo <span id="v3DueBadge"></span></button><button class="nav-link" data-view="journal"><span class="nav-icon"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h14v17H5a2 2 0 0 1 0-4h14M5 4a2 2 0 0 0-2 2v13M8 8h8M8 12h6"/></svg></span>Jurnal Umum</button>
+        <button class="nav-link" data-view="inventory"><span class="nav-icon">▦</span>Barang &amp; stok</button><button class="nav-link" data-view="billing"><span class="nav-icon">▤</span>Nota &amp; tagihan <span id="v3DueBadge"></span></button><button class="nav-link" data-view="journal"><span class="nav-icon"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h14v17H5a2 2 0 0 1 0-4h14M5 4a2 2 0 0 0-2 2v13M8 8h8M8 12h6"/></svg></span>Jurnal Umum</button>
         <div class="nav-section-label">AKUNTANSI</div>
         <button class="nav-link" data-view="reports"><span class="nav-icon"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h9l4 4v14H6zM15 3v5h4M9 12h7M9 16h7"/></svg></span>Laporan Keuangan</button>
         <button class="nav-link" data-view="analysis"><span class="nav-icon"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18M7 17v-5M12 17V8M17 17V5"/></svg></span>Analisis Kinerja</button>
@@ -1026,15 +1030,15 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
         </section>
 
         <section class="view" id="view-inventory">
- <div class="page-heading"><div><div class="eyebrow">OPERASIONAL USAHA · V3.0</div><h1>Produk &amp; persediaan</h1><p>Kelola stok dan harga jual; modal barang terjual dihitung otomatis.</p></div><button class="btn btn-primary" id="v3AddProduct">＋ Tambah produk</button></div>
+ <div class="page-heading"><div><div class="eyebrow">OPERASIONAL USAHA · V3.0</div><h1>Barang &amp; stok</h1><p>Catat barang yang dibeli dan dijual. Jumlah stok, modal barang terjual, dan laba kotor dihitung otomatis.</p></div><button class="btn btn-primary" id="v3AddProduct">＋ Tambah barang</button></div>
  <div class="v3-metrics" id="v3InventoryMetrics"></div>
- <article class="panel v3-panel"><div class="panel-heading"><div><h2>Daftar produk</h2><p id="v3InventoryNote"></p></div><input id="v3ProductSearch" type="search" placeholder="Cari produk / SKU"></div><div class="table-wrap"><table><thead><tr><th>Produk / SKU</th><th>Stok</th><th>HPP rata-rata</th><th>Harga jual</th><th>Nilai stok</th><th>Aksi</th></tr></thead><tbody id="v3ProductRows"></tbody></table></div></article>
- <article class="panel v3-panel"><div class="panel-heading"><div><h2>Riwayat mutasi stok</h2><p>Transaksi produk yang sudah terhubung dengan jurnal.</p></div></div><div class="table-wrap"><table><thead><tr><th>Tanggal</th><th>Produk</th><th>Jenis</th><th>Jumlah</th><th>Nominal</th><th>HPP</th></tr></thead><tbody id="v3MovementRows"></tbody></table></div></article>
+ <article class="panel v3-panel"><div class="panel-heading"><div><h2>Daftar barang</h2><p id="v3InventoryNote"></p></div><input id="v3ProductSearch" type="search" placeholder="Cari nama atau kode barang"></div><div class="table-wrap"><table><thead><tr><th>Nama barang / kode</th><th>Sisa stok</th><th>Modal 1 satuan</th><th>Harga jual 1 satuan</th><th>Total modal stok</th><th>Aksi</th></tr></thead><tbody id="v3ProductRows"></tbody></table></div></article>
+ <article class="panel v3-panel"><div class="panel-heading"><div><h2>Riwayat barang masuk &amp; keluar</h2><p>Pembelian menambah stok, penjualan mengurangi stok, dan retur mengembalikan barang.</p></div></div><div class="table-wrap"><table><thead><tr><th>Tanggal</th><th>Produk</th><th>Jenis</th><th>Jumlah</th><th>Total transaksi</th><th>Modal barang terjual (HPP)</th></tr></thead><tbody id="v3MovementRows"></tbody></table></div></article>
 </section>
 <section class="view" id="view-billing">
- <div class="page-heading"><div><div class="eyebrow">OPERASIONAL USAHA · V3.0</div><h1>Invoice &amp; jatuh tempo</h1><p>Kelola tagihan, pembayaran bertahap, dan bukti penjualan.</p></div><button class="btn btn-primary" id="v3NewInvoice">＋ Catat penjualan</button></div>
+ <div class="page-heading"><div><div class="eyebrow">OPERASIONAL USAHA · V3.0</div><h1>Nota &amp; tagihan</h1><p>Kelola tagihan, pembayaran bertahap, dan bukti penjualan.</p></div><button class="btn btn-primary" id="v3NewInvoice">＋ Catat penjualan</button></div>
  <div class="v3-metrics" id="v3BillMetrics"></div>
- <article class="panel v3-panel"><div class="panel-heading"><div><h2>Utang &amp; piutang</h2><p>Termasuk tagihan lama yang belum ditautkan. Tautkan pembayaran lama melalui Edit transaksi; saldo awal dan pembayaran bebas tidak otomatis dialokasikan ke tagihan.</p></div><select id="v3BillFilter"><option value="all">Semua tagihan</option><option value="ar">Piutang pelanggan</option><option value="ap">Utang usaha</option><option value="urgent">Jatuh tempo ≤ 7 hari</option><option value="unlinked">Data lama / belum ditautkan</option><option value="paid">Lunas</option></select></div><div class="table-wrap"><table><thead><tr><th>Tagihan</th><th>Pihak</th><th>Jenis</th><th>Tempo</th><th>Sisa tercatat</th><th>Status</th><th>Aksi</th></tr></thead><tbody id="v3BillRows"></tbody></table></div></article>
+ <article class="panel v3-panel"><div class="panel-heading"><div><h2>Utang &amp; piutang</h2><p>Lihat uang yang belum diterima dari pelanggan dan utang yang belum dibayar. Jika pembayaran sudah pernah dicatat, buka Edit transaksi dan pilih tagihannya. Jangan catat dua kali.</p></div><select id="v3BillFilter"><option value="all">Semua tagihan</option><option value="ar">Piutang pelanggan</option><option value="ap">Utang usaha</option><option value="urgent">Jatuh tempo ≤ 7 hari</option><option value="unlinked">Data lama / belum ditautkan</option><option value="paid">Lunas</option></select></div><div class="table-wrap"><table><thead><tr><th>Tagihan</th><th>Pelanggan / pemasok</th><th>Jenis</th><th>Batas bayar</th><th>Sisa belum dibayar</th><th>Status</th><th>Aksi</th></tr></thead><tbody id="v3BillRows"></tbody></table></div></article>
  <article class="panel v3-panel"><div class="panel-heading"><div><h2>Invoice &amp; nota penjualan</h2><p>Cetak penjualan tunai sebagai nota dan penjualan kredit sebagai invoice. Simpan PDF melalui menu cetak browser.</p></div><input id="v3InvoiceSearch" type="search" placeholder="Cari penjualan / pelanggan"></div><div class="table-wrap"><table><thead><tr><th>Tanggal</th><th>Nomor dokumen</th><th>Penjualan</th><th>Pelanggan</th><th>Total</th><th>Aksi</th></tr></thead><tbody id="v3InvoiceRows"></tbody></table></div></article>
 </section>
 <section class="view" id="view-journal">
@@ -1180,7 +1184,7 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
           <article class="panel license-security-note"><b>Informasi penting tentang aktivasi versi ini</b><p>Penerbitan dan aktivasi lisensi pada Online Edition disimpan dan diverifikasi oleh server. Pengguna dapat masuk setelah administrator mengaktifkan lisensi atau setelah memasukkan kode yang valid. Sistem ini belum terhubung dengan pembayaran otomatis.</p></article>
         </section>
       </div>
-      <footer class="app-footer"><span>© 2026 ManFin SmartBook · v3.0</span><span>Automated bookkeeping · Financial reporting · Performance analytics · Dikembangkan oleh <b>MIWUT</b></span></footer>
+      <footer class="app-footer"><span>© 2026 ManFin SmartBook · v3.0.2</span><span>Automated bookkeeping · Financial reporting · Performance analytics · Dikembangkan oleh <b>MIWUT</b></span></footer>
     </main>
   </div>
 
@@ -1195,17 +1199,17 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
 <optgroup label="Modal, pinjaman &amp; uang pemilik"><option value="capital">Tambah modal dari pemilik</option><option value="withdrawal">Ambil uang usaha untuk pribadi</option><option value="loan_received">Terima uang pinjaman</option><option value="loan_payment">Bayar cicilan pinjaman</option><option value="interest_cash">Bayar bunga pinjaman saja</option></optgroup>
 <optgroup label="Peralatan, pajak &amp; pencatatan lain"><option value="asset_purchase">Beli peralatan / aset usaha</option><option value="depreciation">Catat berkurangnya nilai peralatan</option><option value="tax_expense_cash">Bayar pajak penghasilan usaha</option><option value="tax_expense_credit">Catat pajak yang belum dibayar</option><option value="pay_tax">Bayar utang pajak yang sudah dicatat</option><option value="other_ar_advance">Berikan uang muka / pinjaman lain</option><option value="other_ar_collect">Terima kembali uang muka / pinjaman lain</option><option value="investment_buy">Tempatkan uang pada investasi jangka pendek</option><option value="investment_redeem">Cairkan investasi jangka pendek</option></optgroup>
         </select></label>
-        <label>Tanggal<input type="date" id="txDate" required /></label>
-        <label>Jumlah transaksi (Rp)<input type="number" id="txAmount" min="1" step="1" placeholder="0" required /></label>
-        <label class="span-2">Keterangan transaksi<input type="text" id="txDescription" maxlength="120" placeholder="Contoh: Jual 5 cup Pop Ice" required /></label>
+        <label id="v3ProductField">Barang yang dibeli / dijual<select id="v3TxProduct"></select><small class="v3-sub">Pilih barang agar stok dan HPP dihitung otomatis.</small></label><label id="v3TxPackModeField">Cara barang dihitung<select id="v3TxPackMode"><option value="unit">Satuan / eceran</option><option value="dus">Dus</option><option value="karton">Karton</option><option value="pak">Pak</option><option value="box">Box</option><option value="lusin">Lusin (12 satuan)</option><option value="kemasan">Kemasan lain</option></select><small class="v3-sub">Pilih dus atau pak jika membeli grosir.</small></label><div id="v3TxPackFields" class="form-grid span-2 hidden"><label><span id="v3TxPackCountLabel">Jumlah kemasan</span><input id="v3TxPackCount" type="number" min="1" max="1000000000" step="1" placeholder="2"></label><label><span id="v3TxPackContentsLabel">Isi tiap kemasan</span><input id="v3TxPackContents" type="number" min=".001" max="1000000000" step=".001" placeholder="24"></label></div><label id="v3QuantityField"><span id="v3TxQuantityLabel">Jumlah barang</span><input type="number" id="v3TxQuantity" min=".001" max="1000000000" step=".001"></label><label>Tanggal<input type="date" id="txDate" required /></label>
+        <label><span id="v3AmountLabel">Jumlah transaksi (Rp)</span><input type="number" id="txAmount" min="1" step="1" placeholder="0" required /></label>
+        <label id="v3TxUnitPriceField" class="hidden"><span id="v3TxUnitPriceLabel">Harga 1 barang (Rp)</span><input type="number" min="0" max="1000000000000" step=".01" id="v3TxUnitPrice"><small class="v3-sub" id="v3TxUnitPriceHelp">Isi harga 1 satuan agar total dihitung otomatis. Jika mengisi total langsung, jumlah barang tidak akan mengubah total tersebut.</small></label><label class="span-2">Keterangan transaksi<input type="text" id="txDescription" maxlength="120" placeholder="Contoh: Jual 5 cup Pop Ice" required /></label>
         <label id="categoryField"><span>Catat sebagai</span><select id="txCategory" required aria-describedby="categoryHelp"><option value="Penjualan">Penjualan</option></select><small id="categoryHelp" style="font-size:11px;line-height:1.45;color:#587267;font-weight:400">Pilih jenis barang atau biaya yang paling sesuai.</small></label>
         <label id="methodField">Metode pembayaran<select id="txMethod"><option>Tunai</option><option>Transfer bank</option><option>QRIS</option><option>Dompet digital</option></select></label>
         <label id="hppField"><span id="hppLabel">Modal barang yang terjual (HPP)</span><input type="number" id="txHpp" min="0" step="1" placeholder="0" /><small id="hppHelp" class="simple-field-help">Contoh: barang dijual Rp5.000, modal bahan/barang Rp3.000, isi Rp3.000. Untuk jasa tanpa stok, isi 0.</small></label>
-        <label id="v3ProductField">Produk (stok otomatis)<select id="v3TxProduct"></select></label><label id="v3QuantityField">Jumlah produk<input type="number" id="v3TxQuantity" min=".001" max="1000000000" step=".001"></label><label id="v3ReturnField">Penjualan yang diretur<select id="v3TxReturn"></select></label><label id="v3PartyField">Nama pelanggan / pemasok (opsional)<input id="v3TxParty" maxlength="150" placeholder="Contoh: Ibu Ani"></label><label id="v3DueField">Tanggal jatuh tempo (opsional)<input id="v3TxDue" type="date"></label><label id="v3SettleField" class="span-2">Hubungkan pembayaran / retur dengan tagihan<select id="v3TxSettle"></select></label><label id="loanClassField">Lama pelunasan pinjaman<select id="txLoanClass"><option value="current">Jangka pendek</option><option value="long">Jangka panjang</option></select></label>
+        <div id="v3TxCostPreview" class="v3-calc span-2 hidden" aria-live="polite"></div><label id="v3ReturnField">Pilih jualan yang dikembalikan<select id="v3TxReturn"></select></label><label id="v3PartyField">Nama pelanggan / pemasok (opsional)<input id="v3TxParty" maxlength="150" placeholder="Contoh: Ibu Ani"></label><label id="v3DueField">Tanggal jatuh tempo (opsional)<input id="v3TxDue" type="date"></label><label id="v3SettleField" class="span-2">Pilih tagihan yang dibayar / dibatalkan<select id="v3TxSettle"></select></label><label id="loanClassField">Lama pelunasan pinjaman<select id="txLoanClass"><option value="current">Jangka pendek</option><option value="long">Jangka panjang</option></select></label>
         <label id="interestField">Bunga cicilan saja (Rp)<input type="number" id="txInterest" min="0" step="1" placeholder="0" /></label>
         <label class="span-2">Catatan (opsional)<textarea id="txNotes" rows="2" placeholder="Nomor bukti, nama pelanggan/pemasok, atau keterangan lain..."></textarea></label>
       </div>
-      <div class="modal-info" id="transactionHint">Pilih kegiatan sesuai transaksi agar catatan usaha tidak dihitung dua kali.</div>
+      <p id="v3TxError" class="v3-form-error hidden" role="alert"></p><div class="modal-info" id="transactionHint">Pilih kegiatan sesuai transaksi agar catatan usaha tidak dihitung dua kali.</div>
       <div class="modal-actions"><button type="button" class="btn btn-light" data-close="transactionModal">Batal</button><button type="submit" class="btn btn-primary">Simpan transaksi</button></div>
     </form>
   </dialog>
@@ -1279,10 +1283,35 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
     <div id="accountDetailContent" class="account-detail-content"></div>
     <div class="modal-actions"><button type="button" class="btn btn-light" data-close="accountDetailModal">Tutup</button></div>
   </dialog>
-<dialog id="v3ProductModal" class="modal"><form id="v3ProductForm"><div class="modal-header"><div><h2 id="v3ProductTitle">Tambah produk</h2><p>Gunakan nama barang yang mudah dipahami.</p></div><button type="button" class="btn btn-light" id="v3CloseProduct">Tutup</button></div>
- <input id="v3ProductID" type="hidden"><div class="form-grid"><label>Nama produk<input id="v3Name" maxlength="150" required placeholder="Contoh: Es cokelat"></label><label>Kode barang / SKU<input id="v3SKU" maxlength="80" required placeholder="Contoh: ES-01"></label><label>Satuan<input id="v3Unit" maxlength="40" required placeholder="pcs, kg, liter"></label><label>Harga jual per satuan (Rp)<input id="v3Price" type="number" min="0" max="1000000000000" step="1" required></label><label>Batas stok minimum<input id="v3Min" type="number" min="0" max="1000000000" step=".001" required></label><label>Tanggal awal pencatatan stok<input id="v3Base" type="date" required></label><label>Jumlah stok awal<input id="v3OpeningQty" type="number" min="0" max="1000000000" step=".001" required></label><label>Total nilai stok awal (Rp)<input id="v3OpeningValue" type="number" min="0" max="1000000000000" step="1" required></label></div>
- <p class="v3-note" id="v3OpeningNote">Stok awal hanya mengalokasikan saldo persediaan yang telah dicatat. Jika belum ada saldo persediaan, gunakan 0 dan catat pembelian produk setelah tanggal awal.</p><div class="modal-footer"><button class="btn btn-primary" type="submit">Simpan produk</button></div></form></dialog>
-<script src="/manfin-v3.js"></script>
+<dialog id="v3ProductModal" class="modal"><form id="v3ProductForm">
+ <div class="modal-header"><div><h2 id="v3ProductTitle">Tambah barang</h2><p>Isi nama dan harga jual. Jika sudah punya barang, beri tahu dari mana stoknya berasal.</p></div><button type="button" class="btn btn-light" id="v3CloseProduct">Tutup</button></div>
+ <input id="v3ProductID" type="hidden"><div class="form-grid">
+ <label>Nama barang<input id="v3Name" maxlength="150" required placeholder="Contoh: Pop Ice cokelat"></label>
+ <label>Satuan barang<input id="v3Unit" maxlength="40" required list="v3UnitOptions" placeholder="Contoh: gelas"><datalist id="v3UnitOptions"><option value="buah"><option value="pcs"><option value="gelas"><option value="bungkus"><option value="botol"><option value="kg"><option value="liter"><option value="lusin"><option value="pak"></datalist><small class="v3-sub">Contoh: 1 gelas, 1 bungkus, atau 1 kg.</small></label>
+ <label>Harga jual 1 satuan (Rp)<input id="v3Price" type="number" min="0" max="1000000000000" step="1" required placeholder="5000"><small class="v3-sub">Harga yang dibayar pelanggan untuk satu barang.</small></label>
+ <label>Ingatkan saat stok tersisa<input id="v3Min" type="number" min="0" max="1000000000" step=".001" placeholder="5"><small class="v3-sub">Isi 0 jika cukup diingatkan saat stok habis.</small></label>
+ </div>
+ <details class="v3-advanced"><summary>Kode barang &amp; pengaturan tanggal (opsional)</summary><div class="form-grid">
+ <label>Kode barang<input id="v3SKU" maxlength="80" placeholder="Dibuat otomatis jika kosong"><small class="v3-sub">Tidak perlu menghafal kode atau SKU.</small></label>
+ <label>Tanggal mulai stok<input id="v3Base" type="date" required><small class="v3-sub">Tanggal acuan stok lama. Pembelian dan penjualan produk dicatat setelah tanggal ini.</small></label>
+ </div></details>
+ <section class="v3-stock-box">
+ <h3>Apakah sudah ada stok?</h3>
+ <label id="v3StockModeField">Pilih keadaan barang Anda<select id="v3StockMode"><option value="none">Belum ada stok — isi nanti</option><option value="new">Sudah beli, tetapi belum dicatat</option><option value="link">Sudah dicatat sebagai pembelian</option><option value="opening">Stok lama yang sudah ada di saldo awal</option></select></label>
+ <div id="v3StockLink" class="hidden"><label>Pilih catatan pembelian yang sudah ada<select id="v3ExistingPurchase"></select></label><small class="v3-sub" id="v3LinkHint">Catatan lama dipakai kembali; tidak membuat pengeluaran baru. Isi jumlah barang pada pembelian tersebut.</small></div>
+ <div id="v3StockValues" class="form-grid hidden"><label id="v3StockPackModeField">Cara barang dihitung<select id="v3StockPackMode"><option value="unit">Satuan / eceran</option><option value="dus">Dus</option><option value="karton">Karton</option><option value="pak">Pak</option><option value="box">Box</option><option value="lusin">Lusin (12 satuan)</option><option value="kemasan">Kemasan lain</option></select><small class="v3-sub">Pilih dus atau pak jika membeli grosir.</small></label><div id="v3StockPackFields" class="form-grid span-2 hidden"><label><span id="v3StockPackCountLabel">Jumlah kemasan</span><input id="v3StockPackCount" type="number" min="1" max="1000000000" step="1" placeholder="2"></label><label><span id="v3StockPackContentsLabel">Isi tiap kemasan</span><input id="v3StockPackContents" type="number" min=".001" max="1000000000" step=".001" placeholder="24"></label></div>
+ <label><span id="v3QtyLabel">Jumlah barang</span><input id="v3OpeningQty" type="number" min="0" max="1000000000" step=".001" placeholder="10"></label>
+ <label id="v3ExactCostField" class="span-2 hidden">Total belanja / modal seluruh barang (Rp)<input id="v3OpeningValue" type="number" min="0" max="1000000000000" step="1" placeholder="Contoh: 96000"><small class="v3-sub">Isi total harga beli barang ini. Tidak perlu tahu harga beli per pcs.</small></label>
+ <label id="v3UnitCostField">Modal 1 satuan (dihitung otomatis)<input id="v3OpeningUnitCost" type="number" min="0" max="1000000000000" step=".01" placeholder="Otomatis"><small class="v3-sub" id="v3StockUnitCostHelp">Opsional: isi jika Anda sudah tahu harga modal satuan.</small></label>
+ </div>
+ <div id="v3StockPayment" class="form-grid hidden"><label>Tanggal beli<input id="v3StockDate" type="date"></label><label>Cara bayar<select id="v3StockMethod"><option value="Tunai">Uang tunai</option><option value="Transfer bank">Transfer bank</option><option value="QRIS">QRIS</option><option value="Dompet digital">Dompet digital</option><option value="credit">Belum bayar (utang pemasok)</option></select></label></div>
+ <div id="v3CostSummary" class="v3-calc hidden" aria-live="polite"></div>
+ <p class="v3-note" id="v3OpeningNote">Tidak perlu isi harga modal sekarang. Klik Beli stok setelah barang tersedia.</p>
+ </section>
+ <p class="v3-form-error hidden" id="v3ProductError" role="alert"></p>
+ <div class="modal-footer"><button class="btn btn-primary" type="submit" id="v3ProductSave">Simpan barang</button></div>
+ </form></dialog>
+<script src="/manfin-v3.js?v=3.0.2"></script>
 <script>
 (() => {
   'use strict';
@@ -2827,8 +2856,8 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
   }
   function renderAll(){renderDashboard();renderTransactions();renderJournal();renderReport();renderAnalysis();renderSettings();v3Render();}
   function openTransaction(tx=null){
-    $('transactionForm').reset();$('editingId').value=tx?.id||'';$('transactionModalTitle').textContent=tx?'Edit transaksi':'Tambah transaksi';
-    $('txDate').value=tx?.date||isoToday;$('txType').value=tx?.type||'sale_cash';$('txAmount').value=tx?.amount??'';$('txDescription').value=tx?.description||'';$('txMethod').value=tx?.method||'Tunai';$('txHpp').value=tx?.hpp??'';$('txLoanClass').value=tx?.loanClass||'current';$('txInterest').value=tx?.interest??'';$('txNotes').value=tx?.notes||'';updateTransactionFields(tx?.category||'');v3Fields(tx||{});$('transactionModal').showModal();
+    $('transactionForm').reset();v3PackReset('v3Tx');v3Draft={id:tx?.id||v3NewID('TX'),createdAt:tx?.createdAt??Date.now()};v3ManualHpp=String(tx?.hpp??'');v3PriceBasis=tx?'total':'unit';v3FormError('v3TxError');$('txHpp').readOnly=false;$('editingId').value=tx?.id||'';$('transactionModalTitle').textContent=tx?'Edit transaksi':'Tambah transaksi';
+    $('txDate').value=tx?.date||v3Today();$('txType').value=tx?.type||'sale_cash';$('txAmount').value=tx?.amount??'';$('txDescription').value=tx?.description||'';$('txMethod').value=tx?.method||'Tunai';$('txHpp').value=tx?.hpp??'';$('txLoanClass').value=tx?.loanClass||'current';$('txInterest').value=tx?.interest??'';$('txNotes').value=tx?.notes||'';updateTransactionFields(tx?.category||'');v3Fields(tx||{});$('transactionModal').showModal();
   }
   function updateTransactionFields(preferredCategory){
     const type=$('txType').value;
@@ -2841,15 +2870,19 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
     $('transactionHint').textContent=SIMPLE_TX_HINTS[type]||'Jurnal dibuat otomatis. Pastikan kegiatan yang dipilih sudah sesuai.';
   }
   function saveTransaction(e){
-    e.preventDefault();const id=$('editingId').value||`TX-${Date.now()}`;const amount=number($('txAmount').value),hpp=number($('txHpp').value),interest=number($('txInterest').value),type=$('txType').value;
-    if(!amount){toast('Nominal transaksi harus lebih dari nol.');return;}
+    e.preventDefault();v3FormError('v3TxError');const id=$('editingId').value||v3Draft?.id||v3NewID('TX');const amount=number($('txAmount').value),hpp=number($('txHpp').value),interest=number($('txInterest').value),type=$('txType').value;
+    if(!amount){v3FormError('v3TxError','Isi total uang transaksi lebih dari Rp0.');return;}
     if(!$('v3TxProduct').value&&hpp>amount&&['sale_cash','sale_credit'].includes(type)){if(!confirm('HPP lebih besar daripada nilai penjualan. Tetap simpan?'))return;}
-    if(!categoryOptions(type).length){toast('Pilih jenis transaksi yang valid.');return;}
+    if(!categoryOptions(type).length){v3FormError('v3TxError','Pilih jenis kegiatan usaha yang benar.');return;}
     const category=normalizeCategory(type,$('txCategory').value);
-    const tx={id,ref:`JU-${String(id).slice(-8)}`,date:$('txDate').value,type,amount,description:$('txDescription').value.trim(),category,method:$('txMethod').value,hpp:['sale_cash','sale_credit','return_cash','return_credit'].includes(type)?hpp:0,loanClass:$('txLoanClass').value,interest:type==='loan_payment'?interest:0,notes:$('txNotes').value.trim(),createdAt:Date.now()};
-    if(!tx.date||!tx.description){toast('Lengkapi tanggal dan deskripsi transaksi.');return;}
-    if(state.opening&&tx.date<=state.opening.date){toast('Tanggal transaksi harus setelah tanggal saldo awal.');return;}
-    const idx=state.transactions.findIndex(t=>t.id===id),next=[...state.transactions];if(idx>=0){tx.createdAt=next[idx].createdAt;next[idx]=v3Extras(tx);}else next.push(v3Extras(tx));if(!v3Apply({...state,transactions:next}))return;
+    const tx={id,ref:`JU-${String(id).slice(-8)}`,date:$('txDate').value,type,amount,description:$('txDescription').value.trim(),category,method:$('txMethod').value,hpp:['sale_cash','sale_credit','return_cash','return_credit'].includes(type)?hpp:0,loanClass:$('txLoanClass').value,interest:type==='loan_payment'?interest:0,notes:$('txNotes').value.trim(),createdAt:v3Draft?.createdAt??Date.now()};
+    if(!tx.date||!tx.description){v3FormError('v3TxError','Isi tanggal dan keterangan transaksi.');return;}
+    if(state.opening&&tx.date<=state.opening.date){v3FormError('v3TxError','Tanggal transaksi harus setelah tanggal saldo awal usaha.');return;}
+    const idx=state.transactions.findIndex(t=>t.id===id),next=[...state.transactions];if(idx>=0){tx.createdAt=next[idx].createdAt??tx.createdAt;next[idx]=v3Extras(tx);}else next.push(v3Extras(tx));
+    const candidate=next.find(t=>t.id===id);if(candidate.productId&&v3.sale.includes(type)){
+      try{const r=v3.previewTransaction(state,candidate);if(r.hpp>amount&&!confirm('Harga jual lebih kecil dari modal barang terjual. Laba kotor negatif. Tetap catat?'))return;if(r.hpp===0&&!confirm('Modal barang terjual Rp0. Jika ini bukan barang gratis, batalkan dan periksa pembelian / stok awal. Tetap catat?'))return;}catch(err){v3FormError('v3TxError',err.message);return;}
+    }
+    if(!v3Apply({...state,transactions:next}))return;
     $('transactionModal').close();saveState();toast(idx>=0?'Transaksi diperbarui; periksa status simpan.':'Transaksi dijurnal; periksa status simpan.');
   }
   const OPENING_IDS={cash:'openingCash',bank:'openingBank',ar:'openingAR',otherAR:'openingOtherAR',shortInvestment:'openingShortInvestment',prepaid:'openingPrepaid',inventory:'openingInventory',fixed:'openingFixed',accumDep:'openingAccumDep',ap:'openingAP',otherPayables:'openingOtherPayables',taxPayable:'openingTaxPayable',shortLoan:'openingShortLoan',longLoan:'openingLongLoan'};
@@ -2864,7 +2897,7 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
     ['sale_cash',4850000,'Penjualan produk tunai','',0,0],['purchase_inventory_cash',1800000,'Pembelian stok barang','',0,0],['sale_cash',3250000,'Penjualan akhir pekan','',1250000,0],['expense_cash',650000,'Biaya listrik dan internet','Utilitas',0,0],['sale_credit',2100000,'Penjualan pelanggan grosir','',700000,0],['capital',3000000,'Tambahan modal pemilik','',0,0],['expense_cash',450000,'Biaya pemasaran','Pemasaran',0,0],['collect_receivable',2100000,'Pelunasan piutang pelanggan','',0,0],['loan_received',5000000,'Pinjaman modal kerja','',0,0],['asset_purchase',2500000,'Pembelian peralatan usaha','',0,0],['depreciation',150000,'Penyusutan peralatan','',0,0]
   ];const next=[...state.transactions];samples.forEach((s,i)=>{const t={id:`DEMO-${Date.now()}-${i}`,ref:`JU-DEMO-${i+1}`,date:date(i%3-2),type:s[0],amount:s[1],description:s[2],category:normalizeCategory(s[0],s[3]),method:'Tunai',hpp:s[4],interest:s[5],loanClass:'current',notes:'Data simulasi ManFin SmartBook',createdAt:Date.now()+i};if(state.opening&&t.date<=state.opening.date)t.date=shiftDate(state.opening.date,1+i);next.push(t);});if(!v3Apply({...state,transactions:next}))return;saveState();toast('Data demonstrasi berhasil ditambahkan.');}
   function deleteTransaction(id){const tx=state.transactions.find(t=>t.id===id);if(!tx||!confirm(`Hapus transaksi “${tx.description}”? Jurnal terkait juga akan dihapus.`))return;if(!v3Apply({...state,transactions:state.transactions.filter(t=>t.id!==id)}))return;saveState();toast('Transaksi dan jurnal terkait telah dihapus.');}
-  function go(view){const session=getSession();if(session?.role==='user'&&!licenseIsActive()){sessionStorage.removeItem(AUTH_SESSION_KEY);updateAuthVisibility();toast('Lisensi Pengguna tidak aktif. Silakan aktifkan lisensi untuk melanjutkan.');return;}if(view==='accounts'&&session?.role!=='admin'){toast('Menu ini hanya tersedia untuk Administrator MIWUT.');return;}document.querySelectorAll('.view').forEach(v=>v.classList.toggle('active',v.id===`view-${view}`));document.querySelectorAll('.nav-link').forEach(b=>b.classList.toggle('active',b.dataset.view===view));$('pageBreadcrumb').textContent=({dashboard:'Dashboard',transactions:'Transaksi',inventory:'Produk & Persediaan',billing:'Invoice & Jatuh Tempo',journal:'Jurnal Umum',reports:'Laporan Keuangan',analysis:'Analisis Kinerja',settings:'Pengaturan & Data',license:'Lisensi & Langganan',accounts:'Akun UMKM'})[view]||'Dashboard';$('sidebar').classList.remove('open');const mainScroller=document.querySelector('.main-area');if(mainScroller)mainScroller.scrollTo({top:0,behavior:'auto'});if(view==='reports')renderReport();if(view==='accounts'){renderRegisteredUsers();renderPresence();void refreshPresence();}if(view==='license'&&session?.role==='admin')renderAdminIssuedLicenses();}
+  function go(view){const session=getSession();if(session?.role==='user'&&!licenseIsActive()){sessionStorage.removeItem(AUTH_SESSION_KEY);updateAuthVisibility();toast('Lisensi Pengguna tidak aktif. Silakan aktifkan lisensi untuk melanjutkan.');return;}if(view==='accounts'&&session?.role!=='admin'){toast('Menu ini hanya tersedia untuk Administrator MIWUT.');return;}document.querySelectorAll('.view').forEach(v=>v.classList.toggle('active',v.id===`view-${view}`));document.querySelectorAll('.nav-link').forEach(b=>b.classList.toggle('active',b.dataset.view===view));$('pageBreadcrumb').textContent=({dashboard:'Dashboard',transactions:'Transaksi',inventory:'Barang & Stok',billing:'Nota & Tagihan',journal:'Jurnal Umum',reports:'Laporan Keuangan',analysis:'Analisis Kinerja',settings:'Pengaturan & Data',license:'Lisensi & Langganan',accounts:'Akun UMKM'})[view]||'Dashboard';$('sidebar').classList.remove('open');const mainScroller=document.querySelector('.main-area');if(mainScroller)mainScroller.scrollTo({top:0,behavior:'auto'});if(view==='reports')renderReport();if(view==='accounts'){renderRegisteredUsers();renderPresence();void refreshPresence();}if(view==='license'&&session?.role==='admin')renderAdminIssuedLicenses();}
   function initCinematicIntro(){
     const intro=$('cinematicIntro'), login=$('loginScreen'), root=$('appRoot'), enter=$('cinematicEnter'), pause=$('cinematicPause'), world=$('cinematicWorld');
     const reduced=window.matchMedia?.('(prefers-reduced-motion: reduce)')?.matches||false;
@@ -2928,19 +2961,19 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
   const v3Button=(action,id,label)=>`<button type="button" class="btn btn-light v3-small" data-v3-action="${action}" data-v3-id="${escapeHtml(id)}">${label}</button>`;
   const v3Metric=(label,value,detail='')=>`<div class="v3-metric"><span>${label}</span><b>${value}</b><small>${detail}</small></div>`;
   function v3Apply(candidate){
-    try{const result=v3.rebuild(candidate);state={...candidate,transactions:result.transactions};return true;}catch(e){toast(e.message);return false;}
+    try{const result=v3.rebuild(candidate);state={...candidate,transactions:result.transactions};return true;}catch(e){if($('v3ProductModal').open)v3FormError('v3ProductError',e.message);else if($('transactionModal').open)v3FormError('v3TxError',e.message);else toast(e.message);return false;}
   }
   function v3Render(){
     let r;try{r=v3.rebuild(state);}catch(e){$('v3InventoryNote').textContent=e.message;return}
     const low=r.stocks.filter(s=>s.qty<=s.minimum),stockValue=r.stocks.reduce((t,s)=>t+s.value,0),residual=r.ledger-stockValue;
-    $('v3InventoryMetrics').innerHTML=v3Metric('Produk terdaftar',r.stocks.length,'Master barang')+v3Metric('Nilai stok produk',rupiah(stockValue),'Rata-rata tertimbang')+v3Metric('Stok menipis',low.length,'Pada atau di bawah batas minimum')+v3Metric('Saldo stok akuntansi',rupiah(r.ledger),'Seluruh transaksi tercatat');
-    $('v3InventoryNote').textContent=`Awal stok: ${state.inventoryStartDate?fmtDate(state.inventoryStartDate):'belum diatur'} · Nilai belum teralokasi ke produk: ${rupiah(residual)}.`+(residual<0?' Periksa transaksi stok manual.':' Transaksi manual lama tidak mengubah jumlah produk.');
+    $('v3InventoryMetrics').innerHTML=v3Metric('Jenis barang',r.stocks.length,'Barang terdaftar')+v3Metric('Total modal stok',rupiah(stockValue),'Harga beli seluruh sisa barang')+v3Metric('Stok hampir habis',low.length,'Perlu belanja lagi')+v3Metric('Stok di laporan keuangan',rupiah(r.ledger),'Termasuk stok lama yang belum dipasangkan');
+    $('v3InventoryNote').textContent=`Mulai catat stok: ${state.inventoryStartDate?fmtDate(state.inventoryStartDate):'belum diatur'} · Modal barang yang belum terhubung ke daftar barang: ${rupiah(residual)}.`+(residual<0?' Periksa catatan jual/beli lama yang belum dipasangkan ke barang.':' Jika sudah mencatat pembelian, pilih catatan lama saat tambah barang atau melalui Edit transaksi. Jangan catat dua kali.');
     const q=$('v3ProductSearch').value.toLowerCase();
-    $('v3ProductRows').innerHTML=r.stocks.filter(s=>(s.product.name+' '+s.product.sku).toLowerCase().includes(q)).map(s=>`<tr><td><b>${escapeHtml(s.product.name)}</b><small class="v3-sub">${escapeHtml(s.product.sku)}</small></td><td><b>${v3Fmt(s.qty)} ${escapeHtml(s.product.unit)}</b>${s.qty<=s.minimum?'<small class="v3-status warn">Stok menipis</small>':''}</td><td>${rupiah(Math.round(s.average))}</td><td>${rupiah(s.product.sellingPrice)}</td><td>${rupiah(s.value)}</td><td class="v3-buttons">${v3Button('purchase',s.product.id,'Beli')}${v3Button('sale',s.product.id,'Jual')}${v3Button('edit-product',s.product.id,'Edit')}${v3Button('delete-product',s.product.id,'Hapus')}</td></tr>`).join('')||'<tr><td colspan="6" class="empty-cell">Belum ada produk yang sesuai. Tambahkan produk untuk mulai.</td></tr>';
+    $('v3ProductRows').innerHTML=r.stocks.filter(s=>(s.product.name+' '+s.product.sku).toLowerCase().includes(q)).map(s=>`<tr><td><b>${escapeHtml(s.product.name)}</b><small class="v3-sub">${escapeHtml(s.product.sku)}</small></td><td><b>${v3Fmt(s.qty)} ${escapeHtml(s.product.unit)}</b>${s.qty<=s.minimum?'<small class="v3-status warn">Stok menipis</small>':''}</td><td>${rupiah(Math.round(s.average))}${s.qty>0&&s.value===0?'<small class="v3-status warn">Modal Rp0 — periksa catatan beli</small>':''}</td><td>${rupiah(s.product.sellingPrice)}</td><td>${rupiah(s.value)}</td><td class="v3-buttons">${v3Button('purchase',s.product.id,'Beli stok')}${v3Button('sale',s.product.id,'Jual')}${v3Button('edit-product',s.product.id,'Edit')}${v3Button('delete-product',s.product.id,'Hapus')}</td></tr>`).join('')||'<tr><td colspan="6" class="empty-cell">Belum ada barang. Klik Tambah barang untuk mulai.</td></tr>';
     const map=new Map(r.stocks.map(s=>[s.product.id,s.product]));
-    $('v3MovementRows').innerHTML=[...r.transactions].filter(t=>t.productId).sort((a,b)=>b.date.localeCompare(a.date)||b.createdAt-a.createdAt).map(t=>`<tr><td>${fmtDate(t.date)}</td><td>${escapeHtml(map.get(t.productId)?.name||'-')}</td><td>${escapeHtml(txLabel(t.type))}</td><td>${v3.sale.includes(t.type)?'−':'+'}${v3Fmt(t.quantity)}</td><td>${rupiah(t.amount)}</td><td>${rupiah(t.hpp||0)}</td></tr>`).join('')||'<tr><td colspan="6" class="empty-cell">Belum ada mutasi stok produk.</td></tr>';
+    $('v3MovementRows').innerHTML=[...r.transactions].filter(t=>t.productId).sort((a,b)=>b.date.localeCompare(a.date)||b.createdAt-a.createdAt).map(t=>`<tr><td>${fmtDate(t.date)}</td><td>${escapeHtml(map.get(t.productId)?.name||'-')}</td><td>${escapeHtml(txLabel(t.type))}</td><td>${v3.sale.includes(t.type)?'−':'+'}${v3Fmt(t.quantity)}${t.pack?`<small class="v3-sub">${v3Fmt(t.pack.count)} ${escapeHtml(t.pack.name)} × ${v3Fmt(t.pack.contents)}</small>`:''}</td><td>${rupiah(t.amount)}</td><td>${rupiah(t.hpp||0)}</td></tr>`).join('')||'<tr><td colspan="6" class="empty-cell">Belum ada mutasi stok produk.</td></tr>';
     const today=v3Today(),urgent=d=>['warn','danger'].includes(v3.dueStatus(d,today)[1]),known=r.debts.filter(d=>d.tracked),ar=known.filter(d=>d.tx.type==='sale_credit').reduce((n,d)=>n+d.remaining,0),ap=known.filter(d=>d.tx.type!=='sale_credit').reduce((n,d)=>n+d.remaining,0),num=known.filter(urgent).length,legacy=r.debts.filter(d=>!d.tracked).length;
-    $('v3BillMetrics').innerHTML=v3Metric('Piutang ditautkan',rupiah(ar),'Sisa tagihan pelanggan')+v3Metric('Utang ditautkan',rupiah(ap),'Sisa tagihan pemasok / beban')+v3Metric('Perlu perhatian',num,'Jatuh tempo dalam 7 hari atau terlambat')+v3Metric('Tagihan lama',legacy,'Perlu verifikasi / penautan');
+    $('v3BillMetrics').innerHTML=v3Metric('Uang belum diterima',rupiah(ar),'Tagihan pelanggan yang sudah dipasangkan')+v3Metric('Utang belum dibayar',rupiah(ap),'Tagihan usaha yang sudah dipasangkan')+v3Metric('Perlu perhatian',num,'Jatuh tempo dalam 7 hari atau terlambat')+v3Metric('Tagihan lama',legacy,'Perlu diperiksa dan dipasangkan');
     $('v3DueBadge').textContent=num?String(num):'';
     $('v3DashboardNotice').innerHTML=num?`<button class="v3-alert" type="button" data-v3-action="open-due"><b>${num} tagihan perlu perhatian</b><span>Lihat utang &amp; piutang →</span></button>`:'';
     const f=$('v3BillFilter').value;
@@ -2948,34 +2981,154 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
     const iq=$('v3InvoiceSearch').value.toLowerCase();
     $('v3InvoiceRows').innerHTML=r.transactions.filter(t=>v3.sale.includes(t.type)&&[t.description,t.party,t.ref].join(' ').toLowerCase().includes(iq)).sort((a,b)=>b.date.localeCompare(a.date)).map(t=>`<tr><td>${fmtDate(t.date)}</td><td>${t.type==='sale_credit'?'INV':'NOTA'}-${escapeHtml(t.ref||t.id)}</td><td>${escapeHtml(t.description)}</td><td>${escapeHtml(t.party||'Pelanggan umum')}</td><td>${rupiah(t.amount)}</td><td>${v3Button('invoice',t.id,'Cetak / PDF')}</td></tr>`).join('')||'<tr><td colspan="6" class="empty-cell">Belum ada penjualan.</td></tr>';
   }
+  const v3NewID=prefix=>prefix+'-'+(globalThis.crypto?.randomUUID?.()||Date.now()+'-'+Math.random().toString(36).slice(2,12));
+  const v3Before=d=>{const x=new Date(d+'T00:00:00Z');x.setUTCDate(x.getUTCDate()-1);return x.toISOString().slice(0,10)};
+  const v3Show=(id,show)=>$(id).classList.toggle('hidden',!show);
+  function v3FormError(id,msg=''){const el=$(id);el.textContent=msg;v3Show(id,Boolean(msg));}
+  let v3StockPriceBasis='total';
+  function v3PackReset(prefix){$(prefix+'PackMode').value='unit';$(prefix+'PackCount').value='';$(prefix+'PackContents').value='';}
+  function v3PackData(prefix){const name=$(prefix+'PackMode').value;return name&&name!=='unit'?{name,count:Number($(prefix+'PackCount').value),contents:Number($(prefix+'PackContents').value)}:null;}
+  function v3PackUI(prefix,enabled,unit,quantityId){
+    const mode=$(prefix+'PackMode');if(!enabled||!mode.value)v3PackReset(prefix);
+    const name=mode.value,active=enabled&&name!=='unit';
+    v3Show(prefix+'PackModeField',enabled);v3Show(prefix+'PackFields',active);
+    $(prefix+'PackCount').required=active;$(prefix+'PackContents').required=active;$(prefix+'PackCount').disabled=!active;$(prefix+'PackContents').disabled=!active;
+    $(prefix+'PackContents').readOnly=active&&name==='lusin';if(active&&name==='lusin')$(prefix+'PackContents').value=12;
+    $(prefix+'PackCountLabel').textContent=active?'Jumlah '+name:'Jumlah kemasan';$(prefix+'PackContentsLabel').textContent='Isi 1 '+(active?name:'kemasan')+' ('+(unit||'satuan')+')';
+    $(quantityId).readOnly=active;
+    return active;
+  }
+  function v3PackCalc(prefix,quantityId,errorId){
+    const pack=v3PackData(prefix);if(!pack)return true;
+    if(!pack.count||!pack.contents){$(quantityId).value='';return false;}
+    try{$(quantityId).value=v3.packQuantity(pack.count,pack.contents);return true;}
+    catch(err){$(quantityId).value='';v3FormError(errorId,err.message);return false;}
+  }
+  function v3Sku(){const used=new Set((state.products||[]).map(p=>p.sku.toLowerCase()));let n=(state.products||[]).length+1;while(used.has(('BRG-'+String(n).padStart(3,'0')).toLowerCase()))n++;return 'BRG-'+String(n).padStart(3,'0');}
   function v3OpenProduct(p){
-    $('v3ProductForm').reset();$('v3ProductTitle').textContent=p?'Edit produk':'Tambah produk';$('v3ProductID').value=p?.id||'';$('v3Name').value=p?.name||'';$('v3SKU').value=p?.sku||'';$('v3Unit').value=p?.unit||'pcs';$('v3Price').value=p?.sellingPrice||0;$('v3Min').value=p?.minimum||0;$('v3OpeningQty').value=p?.openingQty||0;$('v3OpeningValue').value=p?.openingValue||0;
-    $('v3Base').value=state.inventoryStartDate||[v3PreviousDay(),state.opening?.date||''].sort().pop();$('v3Base').readOnly=Boolean(state.inventoryStartDate);$('v3ProductModal').showModal();
+    $('v3ProductForm').reset();v3PackReset('v3Stock');v3StockPriceBasis='total';v3FormError('v3ProductError');
+    $('v3ProductTitle').textContent=p?'Edit barang':'Tambah barang';$('v3ProductID').value=p?.id||'';$('v3Name').value=p?.name||'';$('v3SKU').value=p?.sku||'';$('v3Unit').value=p?.unit||'buah';$('v3Price').value=p?.sellingPrice??'';$('v3Min').value=p?.minimum??0;
+    $('v3Base').value=state.inventoryStartDate||[v3PreviousDay(),state.opening?.date||''].sort().pop();$('v3Base').readOnly=Boolean(state.inventoryStartDate);
+    $('v3StockMode').value=p?'opening':'none';$('v3OpeningQty').value=p?.openingQty||'';$('v3OpeningValue').value=p?.openingValue??'';$('v3OpeningUnitCost').value=p?.openingQty?Math.round(p.openingValue/p.openingQty*100)/100:'';
+    $('v3StockDate').value=v3Today();$('v3ExistingPurchase').innerHTML='<option value="">Pilih pembelian...</option>'+v3.purchaseCandidates(state).map(t=>`<option value="${escapeHtml(t.id)}">${fmtDate(t.date)} · ${escapeHtml(t.description||'Pembelian')} · ${rupiah(t.amount)}</option>`).join('');
+    v3ProductMode();$('v3ProductModal').showModal();
   }
-  function v3SaveProduct(e){e.preventDefault();const id=$('v3ProductID').value||'P-'+crypto.randomUUID(),p={id,name:$('v3Name').value.trim(),sku:$('v3SKU').value.trim(),unit:$('v3Unit').value.trim(),sellingPrice:Number($('v3Price').value),minimum:Number($('v3Min').value),openingQty:Number($('v3OpeningQty').value),openingValue:Number($('v3OpeningValue').value)},products=[...(state.products||[])],i=products.findIndex(x=>x.id===id);
-    if(i>=0){if(products[i].unit!==p.unit&&state.transactions.some(t=>t.productId===id)){toast('Satuan produk tidak dapat diubah setelah memiliki mutasi stok.');return;}if((products[i].openingQty!==p.openingQty||products[i].openingValue!==p.openingValue)&&!confirm('Mengubah stok awal akan menghitung ulang HPP transaksi produk. Lanjutkan?'))return;products[i]=p;}else products.push(p);
-    if(v3Apply({...state,products,inventoryStartDate:state.inventoryStartDate||$('v3Base').value})){$('v3ProductModal').close();saveState();toast('Produk berhasil disimpan.');}
+  function v3ProductMode(){
+    const edit=Boolean($('v3ProductID').value),mode=edit?'opening':$('v3StockMode').value;
+    v3Show('v3StockModeField',!edit);v3Show('v3StockValues',mode!=='none');v3Show('v3StockLink',mode==='link');v3Show('v3UnitCostField',mode!=='link');v3Show('v3ExactCostField',mode==='opening'||mode==='new');v3Show('v3StockPayment',mode==='new');v3Show('v3CostSummary',mode!=='none');
+    const packed=v3PackUI('v3Stock',mode!=='none',$('v3Unit').value,'v3OpeningQty');
+    $('v3OpeningUnitCost').readOnly=packed||mode==='link';$('v3StockUnitCostHelp').textContent=packed?'Dihitung dari total belanja dibagi seluruh isi kemasan.':'Dihitung dari total belanja; boleh diisi jika tahu modal satuan.';
+    $('v3OpeningQty').required=mode==='new'||mode==='link';$('v3ExistingPurchase').required=mode==='link';$('v3StockDate').required=mode==='new';
+    $('v3QtyLabel').textContent=mode==='link'?'Jumlah barang pada pembelian itu':mode==='opening'?'Jumlah barang pada tanggal mulai stok':'Jumlah barang yang dibeli';
+    const notes={none:'Belum ada stok? Simpan barang dahulu, lalu gunakan tombol Beli stok saat belanja barang.',new:'Akan membuat satu catatan pembelian dan menambah stok. Pilih ini hanya jika pembelian tersebut belum pernah dicatat.',link:'Gunakan catatan pembelian yang sudah ada — tidak ada pengeluaran tambahan. Jika ada penjualan lama, hubungkan juga melalui Edit transaksi.',opening:'Gunakan hanya untuk barang yang nilainya sudah tercatat pada tanggal mulai stok. Tidak membuat pembelian atau jurnal baru.'};
+    $('v3OpeningNote').textContent=edit?'Stok saat ini berubah melalui Beli stok / Jual. Bagian ini hanya untuk memperbaiki stok lama pada tanggal mulai; perubahan akan menghitung ulang HPP.':notes[mode];
+    $('v3LinkHint').textContent=v3.purchaseCandidates(state).length?'Pilih pembelian yang belum dipasangkan ke barang.':'Belum ada pembelian yang bisa dipilih setelah tanggal mulai stok. Jika stok sudah masuk saldo awal, pilih opsi stok lama. Jangan mencatat ulang pembelian yang sama.';
+    v3ProductCalc();
   }
+  function v3ProductCalc(source){
+    const mode=$('v3ProductID').value?'opening':$('v3StockMode').value,q=Number($('v3OpeningQty').value),box=$('v3CostSummary');if(mode==='none')return;
+    const link=state.transactions.find(t=>t.id===$('v3ExistingPurchase').value);
+    try{
+      if(mode==='link'){$('v3OpeningValue').value=link?.amount??'';$('v3OpeningUnitCost').value=link&&q?Math.round(link.amount/q*100)/100:'';}
+      else{
+        if(source==='unit'&&!v3PackData('v3Stock'))v3StockPriceBasis='unit';
+        if(source==='total'||v3PackData('v3Stock'))v3StockPriceBasis='total';
+        if((source==='qty'||source==='unit')&&v3StockPriceBasis==='unit'&&$('v3OpeningUnitCost').value!=='')$('v3OpeningValue').value=v3.totalCost(q,Number($('v3OpeningUnitCost').value));
+        else if(source==='total'||source==='qty'||source==='pack'||source==='mode')$('v3OpeningUnitCost').value=q&&$('v3OpeningValue').value!==''?Math.round(Number($('v3OpeningValue').value)/q*100)/100:'';
+      }
+      const value=Number($('v3OpeningValue').value),price=number($('v3Price').value);
+      let html=`<div class="v3-calc-grid"><div><span>Total modal barang</span><b>${rupiah(value)}</b></div><div><span>Modal rata-rata 1 satuan</span><b>${q?'Rp '+v3Fmt(value/q):'—'}</b></div><div><span>Selisih harga jual &amp; modal per satuan</span><b>${q?rupiah(Math.round(price-value/q)):'—'}</b></div></div>`;
+      if(mode==='opening'){const available=Math.max(0,v3.ledgerInventory(state,$('v3Base').value)-(state.products||[]).filter(p=>p.id!==$('v3ProductID').value).reduce((n,p)=>n+Number(p.openingValue||0),0));html+=`<small>Nilai stok lama yang masih dapat digunakan: ${rupiah(available)}.</small>`;}
+      box.innerHTML=html;box.classList.toggle('warning',q>0&&value===0);
+      if(q>0&&value===0)box.innerHTML+='<small>Modal belum diisi. HPP bisa menjadi Rp0. Isi harga beli yang sebenarnya.</small>';
+    }catch(err){box.textContent=err.message;box.classList.add('warning');}
+  }
+  function v3SaveProduct(e){
+    e.preventDefault();v3FormError('v3ProductError');
+    const editId=$('v3ProductID').value,mode=editId?'opening':$('v3StockMode').value,id=editId||v3NewID('P'),products=[...(state.products||[])],i=products.findIndex(x=>x.id===id),qty=mode==='none'?0:Number($('v3OpeningQty').value),value=mode==='none'?0:Number($('v3OpeningValue').value);
+    const pack=mode!=='none'?v3PackData('v3Stock'):null;
+    if(pack){try{if(v3.packQuantity(pack.count,pack.contents)!==qty)throw Error('Periksa kembali jumlah kemasan dan isi tiap kemasan.');}catch(err){v3FormError('v3ProductError',err.message);return;}}
+    const p={id,name:$('v3Name').value.trim(),sku:$('v3SKU').value.trim()||v3Sku(),unit:$('v3Unit').value.trim(),sellingPrice:Number($('v3Price').value),minimum:Number($('v3Min').value||0),openingQty:mode==='opening'?qty:0,openingValue:mode==='opening'?value:0};
+    let date=state.inventoryStartDate||$('v3Base').value,next=[...state.transactions];
+    if(!p.name||!p.unit){v3FormError('v3ProductError','Isi nama dan satuan barang terlebih dahulu.');return;}
+    if((mode==='new'||mode==='link')&&!(qty>0)){v3FormError('v3ProductError','Masukkan jumlah barang yang dibeli, lebih dari 0.');return;}
+    if(mode==='new'){
+      const when=$('v3StockDate').value,method=$('v3StockMethod').value,credit=method==='credit',type=credit?'purchase_inventory_credit':'purchase_inventory_cash';
+      if(!(value>0)){v3FormError('v3ProductError','Isi harga modal atau total harga beli lebih dari Rp0.');return;}
+      if(!when){v3FormError('v3ProductError','Pilih tanggal pembelian.');return;}
+      if(!state.inventoryStartDate&&when<=date)date=[v3Before(when),state.opening?.date||''].sort().pop();
+      const tid=v3NewID('TX');next.push({id:tid,ref:'JU-'+tid.slice(-8),date:when,type,amount:value,description:('Beli stok '+p.name).slice(0,120),category:normalizeCategory(type,''),method:credit?'Tunai':method,hpp:0,productId:id,quantity:qty,...(pack?{pack}:{}),loanClass:'current',interest:0,notes:'Pembelian saat menambah barang',createdAt:Date.now()});
+    }else if(mode==='link'){
+      const idx=next.findIndex(t=>t.id===$('v3ExistingPurchase').value&&!t.productId&&v3.purchase.includes(t.type));if(idx<0){v3FormError('v3ProductError','Pilih catatan pembelian yang belum terhubung ke barang.');return;}
+      if(!state.inventoryStartDate&&next[idx].date<=date)date=[v3Before(next[idx].date),state.opening?.date||''].sort().pop();
+      next[idx]={...next[idx],productId:id,quantity:qty,...(pack?{pack}:{})};
+    }else if(mode==='opening'&&qty>0&&value===0){
+      if(!(i>=0&&products[i].openingQty===qty&&products[i].openingValue===0)&&!confirm('Harga modal barang Rp0. Benar-benar barang gratis / tanpa biaya? Jika bukan, batalkan dan isi modal sebenarnya.'))return;
+    }
+    if(i>=0){if(products[i].unit!==p.unit&&state.transactions.some(t=>t.productId===id)){v3FormError('v3ProductError','Satuan barang tidak dapat diganti setelah pernah dibeli atau dijual.');return;}if((products[i].openingQty!==p.openingQty||products[i].openingValue!==p.openingValue)&&!confirm('Mengubah modal atau jumlah awal akan menghitung ulang HPP penjualan lama. Lanjutkan?'))return;products[i]=p;}else products.push(p);
+    if(v3Apply({...state,products,inventoryStartDate:date,transactions:next})){$('v3ProductModal').close();saveState();toast(mode==='new'?'Barang dan pembelian berhasil dicatat.':mode==='link'?'Barang terhubung ke pembelian lama, tanpa catatan ganda.':'Barang berhasil disimpan.');}
+  }
+  let v3Draft=null,v3ManualHpp='',v3PriceBasis='unit';
   function v3Fields(tx=null){
     const type=$('txType').value,linked=v3.sale.includes(type)||v3.purchase.includes(type)||v3.returns.includes(type),isReturn=v3.returns.includes(type),settleType=v3.settlements[type];
-    const show=(id,yes)=>{$(id).classList.toggle('hidden',!yes)};
     const product=$('v3TxProduct'),ret=$('v3TxReturn'),settle=$('v3TxSettle'),pv=tx?(tx.productId||''):product.value,rv=tx?(tx.returnOf||''):ret.value,sv=tx?(tx.settlesId||''):settle.value;
-    if(tx){$('v3TxQuantity').value=tx.quantity||'';$('v3TxParty').value=tx.party||'';$('v3TxDue').value=tx.dueDate||'';}
-    product.innerHTML='<option value="">Manual / jasa tanpa stok produk</option>'+(state.products||[]).map(p=>`<option value="${escapeHtml(p.id)}">${escapeHtml(p.name)} · ${escapeHtml(p.sku)}</option>`).join('');product.value=linked?pv:'';
-    ret.innerHTML='<option value="">Pilih penjualan asli</option>'+state.transactions.filter(t=>t.id!==$('editingId').value&&t.type===(type==='return_cash'?'sale_cash':'sale_credit')&&t.productId&&t.productId===product.value).map(t=>`<option value="${escapeHtml(t.id)}">${fmtDate(t.date)} · ${escapeHtml(t.description)} · ${v3Fmt(t.quantity)} · ${rupiah(t.amount)}</option>`).join('');ret.value=isReturn?rv:'';
-    settle.innerHTML='<option value="">Tidak ditautkan / saldo awal</option>'+state.transactions.filter(t=>t.id!==$('editingId').value&&t.type===settleType).map(t=>`<option value="${escapeHtml(t.id)}">${fmtDate(t.date)} · ${escapeHtml(t.party||t.description)} · ${rupiah(t.amount)}</option>`).join('');settle.value=settleType?sv:'';
-    show('v3ProductField',linked);show('v3QuantityField',linked&&Boolean(product.value));show('v3ReturnField',isReturn&&Boolean(product.value));show('v3PartyField',v3.sale.includes(type)||v3.credit.includes(type)||v3.purchase.includes(type));show('v3DueField',v3.credit.includes(type));show('v3SettleField',Boolean(settleType)&&!(isReturn&&product.value));
-    $('txHpp').readOnly=linked&&Boolean(product.value);$('v3TxQuantity').required=linked&&Boolean(product.value);$('v3TxReturn').required=isReturn&&Boolean(product.value);
-    if(product.value){$('hppHelp').textContent='HPP dihitung otomatis berdasarkan rata-rata biaya stok pada tanggal transaksi.';$('txHpp').value='';}
-    else $('hppHelp').textContent='Isi modal barang yang terjual secara manual. Untuk jasa tanpa stok, isi 0.';
+    const wasAuto=$('txHpp').readOnly;
+    if(tx){$('v3TxQuantity').value=tx.quantity||'';$('v3TxParty').value=tx.party||'';$('v3TxDue').value=tx.dueDate||'';v3ManualHpp=tx.productId?'':String(tx.hpp??'');}
+    product.innerHTML='<option value="">Tidak memakai stok otomatis / jasa</option>'+(state.products||[]).map(p=>`<option value="${escapeHtml(p.id)}">${escapeHtml(p.name)} · ${escapeHtml(p.sku)}</option>`).join('');product.value=linked?pv:'';
+    ret.innerHTML='<option value="">Pilih jualan sebelumnya</option>'+state.transactions.filter(t=>t.id!==$('editingId').value&&t.type===(type==='return_cash'?'sale_cash':'sale_credit')&&t.productId&&t.productId===product.value).map(t=>`<option value="${escapeHtml(t.id)}">${fmtDate(t.date)} · ${escapeHtml(t.description)} · ${v3Fmt(t.quantity)} · ${rupiah(t.amount)}</option>`).join('');ret.value=isReturn?rv:'';
+    settle.innerHTML='<option value="">Tanpa tagihan tertentu / saldo awal</option>'+state.transactions.filter(t=>t.id!==$('editingId').value&&t.type===settleType).map(t=>`<option value="${escapeHtml(t.id)}">${fmtDate(t.date)} · ${escapeHtml(t.party||t.description)} · ${rupiah(t.amount)}</option>`).join('');settle.value=settleType?sv:'';
+    const p=(state.products||[]).find(p=>p.id===product.value),auto=linked&&Boolean(p);
+    if(tx){v3PackReset('v3Tx');if(tx.pack&&v3.purchase.includes(type)){$('v3TxPackMode').value=tx.pack.name;$('v3TxPackCount').value=tx.pack.count;$('v3TxPackContents').value=tx.pack.contents;}}
+    const packed=v3PackUI('v3Tx',auto&&v3.purchase.includes(type),p?.unit,'v3TxQuantity');
+    $('v3TxUnitPrice').readOnly=packed;$('v3TxUnitPriceHelp').textContent=packed?'Otomatis: total belanja dibagi seluruh barang. Isi total belanja saja.':'Isi total terlebih dahulu. Harga satuan dihitung otomatis; boleh diisi jika sudah tahu harga satuan.';
+    if(packed)v3PriceBasis='total';
+    v3Show('v3ProductField',linked);v3Show('v3QuantityField',auto);v3Show('v3TxUnitPriceField',auto&&!isReturn);v3Show('v3ReturnField',isReturn&&auto);v3Show('v3PartyField',v3.sale.includes(type)||v3.credit.includes(type)||v3.purchase.includes(type));v3Show('v3DueField',v3.credit.includes(type));v3Show('v3SettleField',Boolean(settleType)&&!(isReturn&&auto));
+    $('txHpp').readOnly=auto;$('v3TxQuantity').required=auto;$('v3TxReturn').required=isReturn&&auto;
+    $('v3TxUnitPrice').disabled=!auto||isReturn;$('v3TxQuantityLabel').textContent=p?'Jumlah barang ('+p.unit+')':'Jumlah barang';
+    $('v3TxUnitPriceLabel').textContent=v3.purchase.includes(type)?'Modal beli 1 satuan (otomatis)':'Harga jual 1 satuan (Rp)';
+    $('v3AmountLabel').textContent=auto?(v3.purchase.includes(type)?'Total belanja barang ini (Rp)':isReturn?'Total uang dikembalikan (Rp)':'Total harga jual (Rp)'):'Jumlah transaksi (Rp)';
+    if(auto){if(!wasAuto&&!tx)v3ManualHpp=$('txHpp').value;$('hppHelp').textContent='Diisi otomatis dari harga modal stok pada tanggal penjualan. Tidak perlu mengetik HPP.';}
+    else{if(wasAuto)$('txHpp').value=v3ManualHpp;$('hppHelp').textContent=isReturn?'Isi total modal barang yang kembali ke stok. Jika tidak ada barang kembali, isi 0.':'Masukkan total modal barang terjual. Contoh: 5 gelas × Rp3.000 = Rp15.000.';}
+    if(tx&&auto){const quantity=Number(tx.quantity);$('v3TxUnitPrice').value=quantity&&tx.amount!=null?Math.round(tx.amount/quantity*100)/100:(v3.sale.includes(type)?p.sellingPrice:'');}
+    if(!auto)$('v3TxUnitPrice').value='';
+    v3TxPreview();
   }
   function v3Extras(tx){
     const type=tx.type,p=$('v3TxProduct').value;
-    if((v3.purchase.includes(type)||v3.sale.includes(type)||v3.returns.includes(type))&&p){tx.productId=p;tx.quantity=Number($('v3TxQuantity').value);if(v3.returns.includes(type))tx.returnOf=$('v3TxReturn').value;}
+    if((v3.purchase.includes(type)||v3.sale.includes(type)||v3.returns.includes(type))&&p){tx.productId=p;tx.quantity=Number($('v3TxQuantity').value);if(v3.purchase.includes(type)){const pack=v3PackData('v3Tx');if(pack)tx.pack=pack;}if(v3.returns.includes(type))tx.returnOf=$('v3TxReturn').value;}
     if(v3.sale.includes(type)||v3.credit.includes(type)||v3.purchase.includes(type))tx.party=$('v3TxParty').value.trim();
     if(v3.credit.includes(type))tx.dueDate=$('v3TxDue').value;
     if(v3.settlements[type]&&!tx.returnOf)tx.settlesId=$('v3TxSettle').value;
     return tx;
+  }
+  function v3TxCalc(source){
+    const p=(state.products||[]).find(p=>p.id===$('v3TxProduct').value),type=$('txType').value,q=Number($('v3TxQuantity').value);
+    if(p&&(v3.sale.includes(type)||v3.purchase.includes(type))){
+      if(v3PackData('v3Tx')&&v3.purchase.includes(type)){v3PriceBasis='total';source='total';}
+      if(source==='total'){ $('v3TxUnitPrice').value=q&&$('txAmount').value!==''?Math.round(Number($('txAmount').value)/q*100)/100:''; }
+      else if(source==='unit'&&$('v3TxUnitPrice').value!==''){try{$('txAmount').value=v3.totalCost(q,Number($('v3TxUnitPrice').value))||'';}catch(err){v3FormError('v3TxError',err.message);return;}}
+    }
+    v3TxPreview();
+  }
+  function v3TxPreview(){
+    const p=(state.products||[]).find(p=>p.id===$('v3TxProduct').value),type=$('txType').value,box=$('v3TxCostPreview'),auto=Boolean(p)&&(v3.sale.includes(type)||v3.purchase.includes(type)||v3.returns.includes(type));
+    v3Show('v3TxCostPreview',auto);if(!auto)return;
+    box.classList.remove('warning');
+    const q=Number($('v3TxQuantity').value),amount=number($('txAmount').value),date=$('txDate').value;
+    if(v3.sale.includes(type)||v3.returns.includes(type))$('txHpp').value='';
+    if(!(q>0)||!amount||!date){box.textContent='Isi tanggal, jumlah barang dan total harga. Biaya modal akan dihitung di sini sebelum disimpan.';return;}
+    if(v3.returns.includes(type)&&!$('v3TxReturn').value){box.textContent='Pilih penjualan yang dikembalikan untuk menghitung modal barang yang kembali.';return;}
+    try{
+      const draft=v3Extras({id:v3Draft?.id||'V3-PREVIEW',createdAt:v3Draft?.createdAt||Date.now(),date,type,amount,description:$('txDescription').value||p.name,hpp:0});
+      const r=v3.previewTransaction(state,draft);
+      if(v3.purchase.includes(type)){
+        box.innerHTML=`<div class="v3-calc-grid"><div><span>Barang masuk</span><b>${v3Fmt(q)} ${escapeHtml(p.unit)}</b></div><div><span>Modal beli 1 satuan</span><b>${'Rp '+v3Fmt(amount/q)}</b></div><div><span>Total modal stok bertambah</span><b>${rupiah(amount)}</b></div></div><small>Modal pembelian masuk ke persediaan, bukan langsung HPP penjualan.</small>`;
+      }else{
+        $('txHpp').value=r.hpp;
+        const sale=v3.sale.includes(type);box.innerHTML=`<div class="v3-calc-grid"><div><span>Modal 1 satuan saat transaksi</span><b>${rupiah(Math.round(r.hpp/q))}</b></div><div><span>${sale?'Total HPP (modal terjual)':'Modal dikembalikan ke stok'}</span><b>${rupiah(r.hpp)}</b></div>${sale?`<div><span>Laba kotor (sebelum biaya usaha)</span><b class="${r.gross<0?'v3-loss':''}">${rupiah(r.gross)}</b></div>`:''}</div><small>${sale?'Harga jual total − modal barang terjual.':'Modal diambil dari penjualan asli.'}</small>`;
+        if(r.hpp===0){box.classList.add('warning');box.innerHTML+='<small> HPP Rp0. Pastikan harga modal stok sudah benar atau barang memang gratis.</small>';}
+      }
+    }catch(err){box.textContent=err.message;box.classList.add('warning');}
   }
   function v3Invoice(t){
     if(!t||!v3.sale.includes(t.type))return;const b=state.business,p=(state.products||[]).find(p=>p.id===t.productId),credit=t.type==='sale_credit',d=v3.rebuild(state).debts.find(d=>d.tx.id===t.id),esc=escapeHtml;
@@ -2985,16 +3138,27 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
   function v3Init(){
     $('v3AddProduct').addEventListener('click',()=>v3OpenProduct());$('v3CloseProduct').addEventListener('click',()=>$('v3ProductModal').close());$('v3ProductForm').addEventListener('submit',v3SaveProduct);
     $('v3NewInvoice').addEventListener('click',()=>openTransaction());for(const id of ['v3ProductSearch','v3InvoiceSearch','v3BillFilter'])$(id).addEventListener(id==='v3BillFilter'?'change':'input',v3Render);
-    $('txType').addEventListener('change',()=>v3Fields());$('v3TxProduct').addEventListener('change',()=>{v3Fields();const p=(state.products||[]).find(p=>p.id===$('v3TxProduct').value);if(p){if(!$('txDescription').value)$('txDescription').value=p.name;if(!$('v3TxQuantity').value)$('v3TxQuantity').value=1;if(v3.sale.includes($('txType').value))$('txAmount').value=Math.round(p.sellingPrice*Number($('v3TxQuantity').value))||'';}});
-    $('v3TxQuantity').addEventListener('input',()=>{const p=(state.products||[]).find(p=>p.id===$('v3TxProduct').value);if(p&&v3.sale.includes($('txType').value))$('txAmount').value=Math.round(p.sellingPrice*Number($('v3TxQuantity').value))||'';});
+    $('v3StockMode').addEventListener('change',()=>{for(const id of ['v3OpeningQty','v3OpeningUnitCost','v3OpeningValue','v3ExistingPurchase'])$(id).value='';v3PackReset('v3Stock');v3StockPriceBasis='total';v3FormError('v3ProductError');v3ProductMode();});
+    for(const [id,source] of [['v3OpeningQty','qty'],['v3OpeningUnitCost','unit'],['v3OpeningValue','total'],['v3Price','price'],['v3Base','date'],['v3ExistingPurchase','link']])$(id).addEventListener(id==='v3ExistingPurchase'?'change':'input',()=>{v3FormError('v3ProductError');v3ProductCalc(source);});
+    $('v3StockPackMode').addEventListener('change',()=>{v3FormError('v3ProductError');const on=v3PackUI('v3Stock',true,$('v3Unit').value,'v3OpeningQty');$('v3OpeningUnitCost').readOnly=on||$('v3StockMode').value==='link';if(on){v3StockPriceBasis='total';$('v3StockPackCount').value=1;if($('v3StockPackMode').value!=='lusin')$('v3StockPackContents').value='';v3PackCalc('v3Stock','v3OpeningQty','v3ProductError');}v3ProductMode();v3ProductCalc('pack');});
+    for(const id of ['v3StockPackCount','v3StockPackContents'])$(id).addEventListener('input',()=>{v3FormError('v3ProductError');v3PackCalc('v3Stock','v3OpeningQty','v3ProductError');v3ProductCalc('pack');});
+    $('v3Unit').addEventListener('input',()=>v3PackUI('v3Stock',Boolean($('v3ProductID').value)||$('v3StockMode').value!=='none',$('v3Unit').value,'v3OpeningQty'));
+    $('v3TxPackMode').addEventListener('change',()=>{v3FormError('v3TxError');const p=(state.products||[]).find(p=>p.id===$('v3TxProduct').value),on=v3PackUI('v3Tx',Boolean(p)&&v3.purchase.includes($('txType').value),p?.unit,'v3TxQuantity');$('v3TxUnitPrice').readOnly=on;if(on){v3PriceBasis='total';$('v3TxPackCount').value=1;if($('v3TxPackMode').value!=='lusin')$('v3TxPackContents').value='';v3PackCalc('v3Tx','v3TxQuantity','v3TxError');}v3TxCalc('total');});
+    for(const id of ['v3TxPackCount','v3TxPackContents'])$(id).addEventListener('input',()=>{v3FormError('v3TxError');v3PackCalc('v3Tx','v3TxQuantity','v3TxError');v3TxCalc('total');});
+    $('txType').addEventListener('change',()=>{v3FormError('v3TxError');v3Fields();v3TxCalc('total');});
+    $('v3TxProduct').addEventListener('change',()=>{v3FormError('v3TxError');v3PackReset('v3Tx');v3Fields();const p=(state.products||[]).find(p=>p.id===$('v3TxProduct').value);if(p){
+      if(!$('txDescription').value)$('txDescription').value=p.name;if(!$('v3TxQuantity').value)$('v3TxQuantity').value=1;
+      if($('txAmount').value!==''){v3PriceBasis='total';v3TxCalc('total');}else if(v3.sale.includes($('txType').value)){$('v3TxUnitPrice').value=p.sellingPrice;v3PriceBasis='unit';v3TxCalc('unit');}else{v3PriceBasis='total';v3TxPreview();}
+    }});
+    for(const id of ['v3TxQuantity','v3TxUnitPrice','txAmount','txDate','v3TxReturn','v3TxDue','v3TxParty','v3TxSettle'])$(id).addEventListener(['txDate','v3TxReturn','v3TxDue','v3TxSettle'].includes(id)?'change':'input',()=>{v3FormError('v3TxError');if(id==='txAmount')v3PriceBasis='total';if(id==='v3TxUnitPrice')v3PriceBasis='unit';v3TxCalc(id==='txAmount'?'total':id==='v3TxQuantity'?v3PriceBasis:id==='v3TxUnitPrice'?'unit':'preview');});
     document.addEventListener('click',e=>{const button=e.target.closest('[data-v3-action]');if(!button)return;const {v3Action:a,v3Id:id}=button.dataset,p=(state.products||[]).find(p=>p.id===id),t=state.transactions.find(t=>t.id===id);
       if(a==='open-due'){$('v3BillFilter').value='urgent';go('billing');v3Render();}
       if(a==='edit-product'&&p)v3OpenProduct(p);
       if(a==='delete-product'&&p){if(state.transactions.some(t=>t.productId===id)){toast('Produk sudah memiliki mutasi dan tidak bisa dihapus.');return;}if(confirm('Hapus produk '+p.name+'?')&&v3Apply({...state,products:state.products.filter(p=>p.id!==id)}))saveState();}
-      if((a==='purchase'||a==='sale')&&p){openTransaction();$('txType').value=a==='purchase'?'purchase_inventory_cash':'sale_cash';updateTransactionFields();v3Fields({productId:id,quantity:1});$('txDescription').value=p.name;$('txAmount').value=a==='sale'?p.sellingPrice||'':'';}
+      if((a==='purchase'||a==='sale')&&p){openTransaction();$('txType').value=a==='purchase'?'purchase_inventory_cash':'sale_cash';updateTransactionFields();v3Fields({productId:id,quantity:1});$('txDescription').value=p.name;$('txAmount').value=a==='sale'?p.sellingPrice||'':'';v3PriceBasis=a==='purchase'?'total':'unit';v3TxPreview();}
       if(a==='edit-tx'&&t)openTransaction(t);
       if(a==='invoice'&&t)v3Invoice(t);
-      if(a==='settle'&&t){const d=v3.rebuild(state).debts.find(d=>d.tx.id===id);if(!d?.remaining)return;openTransaction();$('txType').value=Object.keys(v3.settlements).find(k=>k!=='return_credit'&&v3.settlements[k]===t.type);updateTransactionFields();v3Fields({settlesId:id});$('txDescription').value=(t.type==='sale_credit'?'Terima piutang: ':'Bayar utang: ')+t.description;$('txAmount').value=d.remaining;}
+      if(a==='settle'&&t){const d=v3.rebuild(state).debts.find(d=>d.tx.id===id);if(!d?.remaining)return;openTransaction();$('txType').value=Object.keys(v3.settlements).find(k=>k!=='return_credit'&&v3.settlements[k]===t.type);updateTransactionFields();v3Fields({settlesId:id});$('txDescription').value=(t.type==='sale_credit'?'Terima piutang: ':'Bayar utang: ')+t.description;$('txAmount').value=d.remaining;v3TxPreview();}
     });
   }
 
