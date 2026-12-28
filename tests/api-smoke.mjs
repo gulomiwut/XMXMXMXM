@@ -86,6 +86,59 @@ try{
  }
  assert.equal((await a('/api/workspace')).data.business.name,'popice');
  assert.equal((await b('/api/workspace')).data.business.name,'sprinkle');
+ // V3: the API recomputes HPP and rejects invalid mutations atomically.
+ const operations={business:{name:'popice'},inventoryStartDate:'2026-12-01',opening:null,products:[{id:'P1',sku:'P1',name:'Pop ice',unit:'pcs',openingQty:0,openingValue:0,minimum:1,sellingPrice:5000}],transactions:[
+  {id:'PBUY',type:'purchase_inventory_cash',date:'2026-12-02',amount:30000,productId:'P1',quantity:10,createdAt:1},
+  {id:'PSALE',type:'sale_credit',date:'2026-12-03',amount:10000,productId:'P1',quantity:2,hpp:999,party:'Pelanggan',dueDate:'2026-12-30',createdAt:2}
+ ]};
+ assert.equal((await a('/api/workspace','PUT',{version:1,data:operations})).version,2);
+ const stored=await a('/api/workspace');assert.equal(stored.data.transactions[1].hpp,6000);
+ await a('/api/workspace','PUT',{version:2,data:{...operations,transactions:[...operations.transactions,{id:'BAD',type:'sale_cash',date:'2026-12-04',amount:5000,productId:'P1',quantity:9}]}},400);
+ assert.equal((await a('/api/workspace')).version,2);
+ assert.equal((await b('/api/workspace')).data.products,undefined);
+
+ // Presence is account-level, session-bound, timestamped by the server, and admin-only.
+ const presencePath='/api/admin/presence',heartbeat='/api/auth/presence';
+ const readPresence=async username=>(await admin(presencePath)).users.find(u=>u.username===username);
+ await guest(presencePath,'GET',undefined,401);
+ await a(presencePath,'GET',undefined,403);
+ await guest(heartbeat,'POST',{},401);
+ await admin(heartbeat,'POST',{},403);
+ await a(heartbeat,'POST',{},403,'https://foreign.invalid');
+ const pop=await readPresence('popice'),spr=await readPresence('sprinkle');
+ assert.equal(pop.online,true);assert.equal(spr.online,true);assert.ok(pop.lastSeenAt>0);
+ assert.deepEqual(Object.keys(pop).sort(),['businessName','id','lastSeenAt','online','ownerName','username']);
+ // One old signal cannot keep an otherwise valid session online.
+ const oldSeen=Date.now()-180000;
+ db.prepare('UPDATE session_presence SET last_seen=? WHERE token IN (SELECT token FROM sessions WHERE uid=?)').run(oldSeen,pop.id);
+ db.prepare('UPDATE account_presence SET last_seen=? WHERE uid=?').run(oldSeen,pop.id);
+ assert.equal((await readPresence('popice')).online,false);
+ assert.equal((await readPresence('popice')).lastSeenAt,oldSeen);
+ const pulse=await a(heartbeat,'POST',{uid:spr.id,lastSeenAt:1});
+ assert.ok(pulse.lastSeenAt>oldSeen);
+ assert.equal((await readPresence('popice')).online,true);
+ assert.equal((await readPresence('sprinkle')).lastSeenAt,spr.lastSeenAt);
+ // Multiple browsers count as one account. Logging out one does not drop another.
+ const second=client();
+ await second('/api/auth/login','POST',{role:'user',username:'popice',password:'Testpass2026!'});
+ assert.equal((await admin(presencePath)).users.filter(x=>x.username==='popice').length,1);
+ await a('/api/auth/logout','POST',{});
+ assert.equal((await readPresence('popice')).online,true);
+ await second('/api/auth/logout','POST',{});
+ const offline=await readPresence('popice');assert.equal(offline.online,false);assert.ok(offline.lastSeenAt>0);
+ await a(heartbeat,'POST',{},401);
+ await a('/api/auth/login','POST',{role:'user',username:'popice',password:'Testpass2026!'});
+ // Expired sessions cannot be refreshed or counted even with a recent signal.
+ db.prepare('UPDATE sessions SET expires=? WHERE uid=?').run(Date.now()-1,pop.id);
+ assert.equal((await readPresence('popice')).online,false);
+ await a(heartbeat,'POST',{},401);
+ await a('/api/auth/login','POST',{role:'user',username:'popice',password:'Testpass2026!'});
+ // Accounts that have never logged in are distinct from previously-connected accounts.
+ const untracked=client();
+ await untracked('/api/auth/register','POST',{username:'notloggedin',password:'Testpass2026!',email:'never@example.test',businessName:'Never logged in',ownerName:'Test',businessType:'Perdagangan'},201);
+ const never=await readPresence('notloggedin');assert.equal(never.online,false);assert.equal(never.lastSeenAt,null);
+ await admin('/api/admin/users/'+never.id,'DELETE',undefined);
+ assert.equal(await readPresence('notloggedin'),undefined);
  // Admin recovery is a short-lived, single-use capability, never a readable password.
  const users=(await admin('/api/admin/users')).users;
  const target=users.find(u=>u.username==='popice'),targetPath='/api/admin/users/'+target.id+'/password-reset';
@@ -174,9 +227,10 @@ try{
  assert.ok(!('password' in du)&&!('code' in du)&&!('hash' in du));
  assert.equal(db.prepare("SELECT count(*) AS n FROM account_security_events WHERE target_uid=? AND action='license_activated_direct'").get(du.id).n,4);
  await admin('/api/admin/users/'+du.id,'PATCH',{status:'rejected'});
+ assert.equal((await readPresence('directumkm')).online,false);await direct(heartbeat,'POST',{},401);
  await admin('/api/admin/licenses','POST',form,400);
  await direct('/api/workspace','GET',undefined,401);
  await b('/api/auth/logout' ,'POST',{});
  await b('/api/workspace','GET',undefined,401);
- console.log('PASS: admin login, password change, session revocation, one-time environment recovery, workspace preservation, old reset blocked, UMKM registration/login, admin-issued one-time recovery, code expiry and session revocation, direct activation, renewals, existing unused codes, account binding, temporary-login gate, licenses, data isolation, conflict, origin, logout.');
+ console.log('PASS: session presence, timeouts, multi-browser logout, restricted access, server timestamps, admin login, password change, session revocation, one-time environment recovery, workspace preservation, old reset blocked, UMKM registration/login, admin-issued one-time recovery, code expiry and session revocation, direct activation, renewals, existing unused codes, account binding, temporary-login gate, licenses, data isolation, conflict, origin, logout.');
 }finally{await new Promise(r=>server.close(r));db.close()}
