@@ -472,7 +472,7 @@ html,body{min-height:100%;}
 </style>
 
 <style id="smartbook-visual-system">
-/* ManFin SmartBook — Miwut design system */
+/* ManFin SmartBook: Miwut design system */
 :root{font-family:system-ui,system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;--ink:#16382b;--muted:#587267;--line:#dbe8df;--bg:#f1f7f2;--panel:#fff;--green:#08794c;--green2:#19a66b;--green-soft:#e5f6eb;--nav:#103d30;--nav2:#174c39;--shadow:0 8px 24px rgba(23,70,49,.055);font-synthesis:none}
 .login-brand-mark svg,.brand-mark svg,.smart-logo-large svg,.book-logo svg,.hero-book-mark svg{width:82%;height:82%;display:block}
 .formal-logo{width:30px;height:30px;display:inline-grid;place-items:center;border-radius:7px;background:#13794f;vertical-align:middle}
@@ -576,7 +576,7 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
 #setupSubmit:disabled{opacity:.65;cursor:wait}
 #setupPanel .login-heading p{margin-bottom:14px}
 </style><style id="cinematic-design">
-/* ManFin SmartBook — original cinematic 3D welcome */
+/* ManFin SmartBook: original cinematic 3D welcome */
 :root{--cine-backdrop:none}
 .cinematic-screen{position:fixed;inset:0;z-index:3000;isolation:isolate;color:#f5fff8;background:#061f18;overflow:auto;overflow-x:hidden;display:flex;flex-direction:column;min-height:100vh;min-height:100dvh;padding:clamp(18px,3vw,48px);font-family:system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif}
 .cinematic-screen::before,.cinematic-screen::after{content:"";position:absolute;inset:0;pointer-events:none;z-index:-2}
@@ -803,7 +803,7 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
 </style>
 
 <style id="manfin-presence-style">
-/* ManFin SmartBook 2.9 — administrator-only session presence dashboard. */
+/* ManFin SmartBook 2.9: administrator-only session presence dashboard. */
 .presence-panel{margin:0 0 20px;overflow:hidden}
 .presence-heading{display:flex;align-items:flex-start;justify-content:space-between;gap:14px;flex-wrap:wrap}
 .presence-heading h2{display:flex;align-items:center;gap:10px}
@@ -845,7 +845,69 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
 <style>
 .v3-advanced {margin:12px 0;border:1px solid #cfe4d7;border-radius:12px;padding:11px 13px;color:#315e48}.v3-advanced summary{cursor:pointer;font-weight:700;font-size:13px}.v3-advanced[open] summary{margin-bottom:12px}.v3-stock-box{border:1px solid #d7e7dd;background:#f6fbf7;border-radius:14px;padding:14px;margin:14px 0}.v3-stock-box h3{font-size:15px;color:#174d35;margin:0 0 10px}.v3-stock-box .form-grid{margin-top:12px}.v3-stock-box label{margin:0}.v3-stock-box select{width:100%}.v3-note{line-height:1.5;margin:10px 0 0}.v3-calc{background:#eaf7ef;border:1px solid #cee8d7;border-radius:12px;padding:12px 14px;color:#164b34;font-size:13px;line-height:1.5;margin-top:10px}.v3-calc b{font-size:15px}.v3-calc .v3-calc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(125px,1fr));gap:12px}.v3-calc .v3-calc-grid div span{display:block;font-size:12px;color:#426357}.v3-calc .v3-loss{color:#a82525}.v3-form-error{background:#fff0ed;color:#9b2828;border:1px solid #f0c5bf;border-radius:9px;padding:11px 13px;font-size:13px;line-height:1.5;margin:10px 0}.v3-calc.warning{background:#fff7e3;border-color:#edd48a;color:#79520a}.v3-stock-box .hidden,.v3-calc.hidden,.v3-form-error.hidden{display:none!important}#v3ProductModal{width:min(760px,calc(100vw - 24px));max-height:90dvh;overflow:auto}#v3ProductModal input,#v3ProductModal select{min-width:0}#v3ProductModal .v3-sub{font-size:11px;font-weight:400;line-height:1.4}#v3ProductModal .modal-header{align-items:flex-start}@media(max-width:560px){#v3ProductModal .form-grid{grid-template-columns:1fr}.v3-stock-box{padding:11px}#v3ProductModal .modal-header h2{font-size:21px}}
 </style>
-<style>.v3-stock-box #v3StockPackFields,#v3TxPackFields{padding:10px;background:#f1f8f3;border:1px solid #d3e7da;border-radius:10px;margin-top:0}#v3TxPackFields.hidden,#v3StockPackFields.hidden{display:none!important}#v3OpeningQty[readonly],#v3TxQuantity[readonly],#v3OpeningUnitCost[readonly],#v3TxUnitPrice[readonly]{background:#eef6f0;color:#135e40;font-weight:700} @media(max-width:560px){#v3TxPackFields,#v3StockPackFields{grid-template-columns:1fr}}</style></head>
+<style>.v3-stock-box #v3StockPackFields,#v3TxPackFields{padding:10px;background:#f1f8f3;border:1px solid #d3e7da;border-radius:10px;margin-top:0}#v3TxPackFields.hidden,#v3StockPackFields.hidden{display:none!important}#v3OpeningQty[readonly],#v3TxQuantity[readonly],#v3OpeningUnitCost[readonly],#v3TxUnitPrice[readonly]{background:#eef6f0;color:#135e40;font-weight:700} @media(max-width:560px){#v3TxPackFields,#v3StockPackFields{grid-template-columns:1fr}}</style><style id="manfin-professional-forms">
+/* V3.0.3: consistent, compact business forms. */
+#v3ProductModal{width:min(740px,calc(100% - 28px));max-height:90vh;max-height:90dvh;border:1px solid #d9e3dc;border-radius:14px;overflow:hidden;background:#fff;color:#202b25;box-shadow:0 18px 64px #102a2450}
+#v3ProductModal #v3ProductForm{padding:0;display:flex;flex-direction:column;max-height:89vh;max-height:89dvh;min-height:0}
+#v3ProductModal .v3-product-header{flex:none;margin:0;padding:20px 24px 17px;border-bottom:1px solid #e8ece9;gap:16px;align-items:flex-start}
+#v3ProductModal .v3-product-header h2{font-size:23px;font-weight:720;line-height:1.2;letter-spacing:-.45px;color:#202b25;margin:0 0 5px}
+#v3ProductModal .v3-product-header p{font-size:13px;font-weight:400;color:#69736e;line-height:1.5;margin:0}
+#v3ProductModal .v3-close{display:grid;place-items:center;flex:none;width:34px;height:34px;font-size:23px;line-height:1;font-weight:400;padding:0;border:1px solid #e1e6e2;border-radius:8px;color:#59665d;background:#fff;cursor:pointer}
+#v3ProductModal .v3-close:hover{background:#f3f6f3;color:#1d3d2c}
+#v3ProductModal .v3-product-body{min-height:0;flex:1 1 auto;overflow:auto;overscroll-behavior:contain;padding:20px 24px;scrollbar-width:thin;scrollbar-color:#c4d4ca transparent}
+#v3ProductModal h3{font-size:15px;line-height:1.4;color:#24352b;font-weight:700;margin:0 0 12px;letter-spacing:0}
+#v3ProductModal .form-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px 16px}
+#v3ProductModal .span-2{grid-column:1/-1}
+#v3ProductModal label:not(.v3-stock-choice){font-size:13px;font-weight:600;line-height:1.45;color:#34473a;display:flex;min-width:0;flex-direction:column;gap:6px}
+#v3ProductModal input:not([type=radio]):not([type=hidden]),#v3ProductModal select:not(.hidden){width:100%;min-height:44px;height:44px;font-size:14px;font-family:inherit;font-weight:500;border:1px solid #d7e0da;color:#202b25;background:#fff;border-radius:8px;padding:10px 12px;box-shadow:none;outline:none;transition:border-color .15s,box-shadow .15s}
+#v3ProductModal input:not([type=radio])::placeholder{color:#87928b;font-weight:400}
+#v3ProductModal input:not([type=radio]):focus,#v3ProductModal select:not(.hidden):focus{border-color:#258359;box-shadow:0 0 0 3px #25835914;outline:none}
+#v3ProductModal input[readonly],#v3ProductModal input:disabled{background:#f2f5f3;color:#416451}
+#v3ProductModal .v3-sub{font-size:12px;font-weight:400;line-height:1.5;color:#69766d;display:block;margin:0}
+#v3ProductModal .v3-advanced{margin:18px 0 0;padding:11px 13px;background:#fff;border:1px solid #e0e7e2;border-radius:8px}
+#v3ProductModal .v3-advanced summary{font-size:13px;font-weight:600;color:#365240;cursor:pointer}
+#v3ProductModal .v3-advanced[open] summary{margin-bottom:13px}
+#v3ProductModal .v3-stock-box{border:0;border-top:1px solid #e7ece8;border-radius:0;background:transparent;padding:19px 0 0;margin:20px 0 0}
+#v3ProductModal .v3-stock-box h3{margin-bottom:6px}
+#v3ProductModal .v3-stock-fieldset{border:0;padding:0;margin:0;min-width:0}
+#v3ProductModal .v3-stock-fieldset legend{font-size:13px;font-weight:400;color:#69766d;margin:0 0 12px;padding:0}
+#v3ProductModal .v3-stock-options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+#v3ProductModal .v3-stock-choice{display:flex;flex-direction:row;align-items:flex-start;gap:10px;border:1px solid #dce5de;background:#fff;border-radius:9px;padding:12px 13px;min-height:68px;min-width:0;cursor:pointer;transition:border-color .15s,background .15s;font-weight:400;color:#26392c}
+#v3ProductModal .v3-stock-choice:hover{border-color:#91ac9a;background:#f9fbf9}
+#v3ProductModal .v3-stock-choice.is-selected,#v3ProductModal .v3-stock-choice:has(input:checked){border-color:#2b875b;background:#f1f8f3}
+#v3ProductModal .v3-stock-choice:focus-within{outline:2px solid #298357;outline-offset:2px}
+#v3ProductModal .v3-stock-choice input[type=radio]{appearance:auto;accent-color:#16734c;width:16px!important;min-width:16px;height:16px!important;min-height:0!important;max-width:16px;flex:none;margin:3px 0 0;padding:0!important;box-shadow:none!important}
+#v3ProductModal .v3-stock-choice span{display:block;min-width:0}
+#v3ProductModal .v3-stock-choice b{font-size:13px;font-weight:650;display:block;line-height:1.4;margin-bottom:3px}
+#v3ProductModal .v3-stock-choice small{font-size:12px;font-weight:400;line-height:1.4;display:block;color:#64736a}
+#v3ProductModal #v3StockMode{display:none!important}
+#v3ProductModal #v3StockLink,#v3ProductModal #v3StockValues,#v3ProductModal #v3StockPayment{margin-top:16px}
+#v3ProductModal #v3StockPackFields{background:#f7f9f7;border:1px solid #e2e9e3;border-radius:8px;padding:13px;margin-top:0}
+#v3ProductModal .v3-calc{background:#f2f8f4;border:1px solid #dce9de;border-radius:8px;padding:13px;margin-top:15px}
+#v3ProductModal .v3-note{background:#f6f8f6;border:1px solid #e7ece7;font-size:12px;line-height:1.5;margin-top:12px;border-radius:8px}
+#v3ProductModal .v3-product-footer{flex:none;display:flex;justify-content:flex-end;align-items:center;gap:10px;padding:15px 24px;border-top:1px solid #e7ece8;background:#fff;margin:0}
+#v3ProductModal .v3-product-footer .btn{min-height:42px;border-radius:8px;font-size:13px;font-weight:650;padding:10px 17px;box-shadow:none}
+#v3ProductModal .v3-product-footer .btn-light{background:white;border:1px solid #d8e3da;color:#41584a}
+#v3ProductModal .v3-product-footer .btn-primary{background:#12734b;border:1px solid #12734b;color:white}
+#v3ProductModal .v3-product-footer .btn-primary:hover{background:#0e603e}
+#v3ProductModal .v3-form-error{margin:12px 0 0}
+.v3-metric{background:#fff;border:1px solid #dde6df;border-radius:10px;box-shadow:none}
+.v3-metric b{font-weight:700}
+.v3-panel select,#transactionModal select{font:500 14px/1.4 system-ui,sans-serif;min-height:43px;border:1px solid #d7e0da;border-radius:8px;background:#fff;color:#26382e;padding:10px 12px;box-shadow:none}
+.v3-panel select:focus,#transactionModal select:focus{outline:none;border-color:#258359;box-shadow:0 0 0 3px #25835914}
+@media(max-width:540px){
+#v3ProductModal{width:calc(100% - 18px);max-height:94vh;max-height:94dvh;border-radius:12px}
+#v3ProductModal #v3ProductForm{max-height:93vh;max-height:93dvh}
+#v3ProductModal .v3-product-header{padding:16px;font-size:13px}
+#v3ProductModal .v3-product-header h2{font-size:21px}
+#v3ProductModal .v3-product-body{padding:16px}
+#v3ProductModal .form-grid,#v3ProductModal .v3-stock-options{grid-template-columns:minmax(0,1fr);gap:11px}
+#v3ProductModal .v3-stock-choice{min-height:60px}
+#v3ProductModal .v3-product-footer{padding:12px 16px}
+#v3ProductModal .v3-product-footer .btn-primary{flex:1}
+}
+</style>
+</head>
 <body>
 
   <section id="cinematicIntro" class="cinematic-screen hidden" role="dialog" aria-modal="true" aria-labelledby="cinematicTitle" aria-hidden="true">
@@ -1030,13 +1092,13 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
         </section>
 
         <section class="view" id="view-inventory">
- <div class="page-heading"><div><div class="eyebrow">OPERASIONAL USAHA · V3.0</div><h1>Barang &amp; stok</h1><p>Catat barang yang dibeli dan dijual. Jumlah stok, modal barang terjual, dan laba kotor dihitung otomatis.</p></div><button class="btn btn-primary" id="v3AddProduct">＋ Tambah barang</button></div>
+ <div class="page-heading"><div><h1>Barang &amp; stok</h1><p>Kelola barang dagangan, pembelian dan persediaan.</p></div><button class="btn btn-primary" id="v3AddProduct">＋ Tambah barang</button></div>
  <div class="v3-metrics" id="v3InventoryMetrics"></div>
- <article class="panel v3-panel"><div class="panel-heading"><div><h2>Daftar barang</h2><p id="v3InventoryNote"></p></div><input id="v3ProductSearch" type="search" placeholder="Cari nama atau kode barang"></div><div class="table-wrap"><table><thead><tr><th>Nama barang / kode</th><th>Sisa stok</th><th>Modal 1 satuan</th><th>Harga jual 1 satuan</th><th>Total modal stok</th><th>Aksi</th></tr></thead><tbody id="v3ProductRows"></tbody></table></div></article>
- <article class="panel v3-panel"><div class="panel-heading"><div><h2>Riwayat barang masuk &amp; keluar</h2><p>Pembelian menambah stok, penjualan mengurangi stok, dan retur mengembalikan barang.</p></div></div><div class="table-wrap"><table><thead><tr><th>Tanggal</th><th>Produk</th><th>Jenis</th><th>Jumlah</th><th>Total transaksi</th><th>Modal barang terjual (HPP)</th></tr></thead><tbody id="v3MovementRows"></tbody></table></div></article>
+ <article class="panel v3-panel"><div class="panel-heading"><div><h2>Daftar barang</h2><p id="v3InventoryNote"></p></div><input id="v3ProductSearch" type="search" placeholder="Cari nama atau kode barang"></div><div class="table-wrap"><table><thead><tr><th>Nama barang / kode</th><th>Sisa stok</th><th>Modal per satuan</th><th>Harga jual</th><th>Total modal stok</th><th>Aksi</th></tr></thead><tbody id="v3ProductRows"></tbody></table></div></article>
+ <article class="panel v3-panel"><div class="panel-heading"><div><h2>Riwayat stok</h2></div></div><div class="table-wrap"><table><thead><tr><th>Tanggal</th><th>Produk</th><th>Jenis</th><th>Jumlah</th><th>Total transaksi</th><th>Modal barang terjual (HPP)</th></tr></thead><tbody id="v3MovementRows"></tbody></table></div></article>
 </section>
 <section class="view" id="view-billing">
- <div class="page-heading"><div><div class="eyebrow">OPERASIONAL USAHA · V3.0</div><h1>Nota &amp; tagihan</h1><p>Kelola tagihan, pembayaran bertahap, dan bukti penjualan.</p></div><button class="btn btn-primary" id="v3NewInvoice">＋ Catat penjualan</button></div>
+ <div class="page-heading"><div><h1>Nota &amp; tagihan</h1><p>Kelola tagihan, pembayaran bertahap, dan bukti penjualan.</p></div><button class="btn btn-primary" id="v3NewInvoice">＋ Catat penjualan</button></div>
  <div class="v3-metrics" id="v3BillMetrics"></div>
  <article class="panel v3-panel"><div class="panel-heading"><div><h2>Utang &amp; piutang</h2><p>Lihat uang yang belum diterima dari pelanggan dan utang yang belum dibayar. Jika pembayaran sudah pernah dicatat, buka Edit transaksi dan pilih tagihannya. Jangan catat dua kali.</p></div><select id="v3BillFilter"><option value="all">Semua tagihan</option><option value="ar">Piutang pelanggan</option><option value="ap">Utang usaha</option><option value="urgent">Jatuh tempo ≤ 7 hari</option><option value="unlinked">Data lama / belum ditautkan</option><option value="paid">Lunas</option></select></div><div class="table-wrap"><table><thead><tr><th>Tagihan</th><th>Pelanggan / pemasok</th><th>Jenis</th><th>Batas bayar</th><th>Sisa belum dibayar</th><th>Status</th><th>Aksi</th></tr></thead><tbody id="v3BillRows"></tbody></table></div></article>
  <article class="panel v3-panel"><div class="panel-heading"><div><h2>Invoice &amp; nota penjualan</h2><p>Cetak penjualan tunai sebagai nota dan penjualan kredit sebagai invoice. Simpan PDF melalui menu cetak browser.</p></div><input id="v3InvoiceSearch" type="search" placeholder="Cari penjualan / pelanggan"></div><div class="table-wrap"><table><thead><tr><th>Tanggal</th><th>Nomor dokumen</th><th>Penjualan</th><th>Pelanggan</th><th>Total</th><th>Aksi</th></tr></thead><tbody id="v3InvoiceRows"></tbody></table></div></article>
@@ -1116,9 +1178,9 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
           <article class="panel presence-panel" id="presencePanel">
             <div class="panel-heading presence-heading"><div><h2><span class="presence-live-mark" aria-hidden="true"></span>Pengguna Online</h2><p>Monitor akun UMKM yang terhubung. Online berarti sesi masih berlaku dan terdeteksi dalam 2 menit terakhir.</p></div><button type="button" class="btn btn-light btn-sm" id="refreshPresence">↻ Perbarui status</button></div>
             <div class="presence-metrics">
-              <div class="presence-metric is-online"><span>Online</span><b id="presenceOnlineCount">—</b></div>
-              <div class="presence-metric"><span>Offline</span><b id="presenceOfflineCount">—</b></div>
-              <div class="presence-metric is-untracked"><span>Belum tercatat</span><b id="presenceUnknownCount">—</b></div>
+              <div class="presence-metric is-online"><span>Online</span><b id="presenceOnlineCount">N/A</b></div>
+              <div class="presence-metric"><span>Offline</span><b id="presenceOfflineCount">N/A</b></div>
+              <div class="presence-metric is-untracked"><span>Belum tercatat</span><b id="presenceUnknownCount">N/A</b></div>
             </div>
             <div class="presence-tools"><input id="presenceSearch" type="search" placeholder="Cari nama UMKM atau username…" aria-label="Cari pengguna berdasarkan nama atau username" /><select id="presenceFilter" aria-label="Filter pengguna online"><option value="online">Online saja</option><option value="all">Semua akun</option><option value="offline">Offline</option><option value="untracked">Belum tercatat</option></select></div>
             <p class="presence-meta" id="presenceMeta">Menunggu data server…</p>
@@ -1184,7 +1246,7 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
           <article class="panel license-security-note"><b>Informasi penting tentang aktivasi versi ini</b><p>Penerbitan dan aktivasi lisensi pada Online Edition disimpan dan diverifikasi oleh server. Pengguna dapat masuk setelah administrator mengaktifkan lisensi atau setelah memasukkan kode yang valid. Sistem ini belum terhubung dengan pembayaran otomatis.</p></article>
         </section>
       </div>
-      <footer class="app-footer"><span>© 2026 ManFin SmartBook · v3.0.2</span><span>Automated bookkeeping · Financial reporting · Performance analytics · Dikembangkan oleh <b>MIWUT</b></span></footer>
+      <footer class="app-footer"><span>© 2026 ManFin SmartBook · v3.0.3</span><span>Automated bookkeeping · Financial reporting · Performance analytics · Dikembangkan oleh <b>MIWUT</b></span></footer>
     </main>
   </div>
 
@@ -1283,35 +1345,43 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
     <div id="accountDetailContent" class="account-detail-content"></div>
     <div class="modal-actions"><button type="button" class="btn btn-light" data-close="accountDetailModal">Tutup</button></div>
   </dialog>
-<dialog id="v3ProductModal" class="modal"><form id="v3ProductForm">
- <div class="modal-header"><div><h2 id="v3ProductTitle">Tambah barang</h2><p>Isi nama dan harga jual. Jika sudah punya barang, beri tahu dari mana stoknya berasal.</p></div><button type="button" class="btn btn-light" id="v3CloseProduct">Tutup</button></div>
- <input id="v3ProductID" type="hidden"><div class="form-grid">
- <label>Nama barang<input id="v3Name" maxlength="150" required placeholder="Contoh: Pop Ice cokelat"></label>
- <label>Satuan barang<input id="v3Unit" maxlength="40" required list="v3UnitOptions" placeholder="Contoh: gelas"><datalist id="v3UnitOptions"><option value="buah"><option value="pcs"><option value="gelas"><option value="bungkus"><option value="botol"><option value="kg"><option value="liter"><option value="lusin"><option value="pak"></datalist><small class="v3-sub">Contoh: 1 gelas, 1 bungkus, atau 1 kg.</small></label>
- <label>Harga jual 1 satuan (Rp)<input id="v3Price" type="number" min="0" max="1000000000000" step="1" required placeholder="5000"><small class="v3-sub">Harga yang dibayar pelanggan untuk satu barang.</small></label>
- <label>Ingatkan saat stok tersisa<input id="v3Min" type="number" min="0" max="1000000000" step=".001" placeholder="5"><small class="v3-sub">Isi 0 jika cukup diingatkan saat stok habis.</small></label>
- </div>
- <details class="v3-advanced"><summary>Kode barang &amp; pengaturan tanggal (opsional)</summary><div class="form-grid">
- <label>Kode barang<input id="v3SKU" maxlength="80" placeholder="Dibuat otomatis jika kosong"><small class="v3-sub">Tidak perlu menghafal kode atau SKU.</small></label>
- <label>Tanggal mulai stok<input id="v3Base" type="date" required><small class="v3-sub">Tanggal acuan stok lama. Pembelian dan penjualan produk dicatat setelah tanggal ini.</small></label>
+<dialog id="v3ProductModal" class="modal" aria-labelledby="v3ProductTitle"><form id="v3ProductForm">
+ <header class="modal-header v3-product-header"><div><h2 id="v3ProductTitle">Tambah barang</h2><p>Lengkapi informasi barang dan stok awal.</p></div><button type="button" class="v3-close" id="v3CloseProduct" aria-label="Tutup formulir">×</button></header><div class="v3-product-body">
+ <input id="v3ProductID" type="hidden"><section class="v3-product-section"><h3>Informasi barang</h3><div class="form-grid">
+ <label>Nama barang<input id="v3Name" maxlength="150" required autofocus placeholder="Mis. Pop Ice Cokelat"></label>
+ <label>Satuan jual<input id="v3Unit" maxlength="40" required list="v3UnitOptions" placeholder="Contoh: gelas"><datalist id="v3UnitOptions"><option value="buah"><option value="pcs"><option value="gelas"><option value="bungkus"><option value="botol"><option value="kg"><option value="liter"><option value="lusin"><option value="pak"></datalist></label>
+ <label>Harga jual per satuan (Rp)<input id="v3Price" type="number" min="0" max="1000000000000" step="1" required placeholder="5000"></label>
+ <label>Batas stok minimum<input id="v3Min" type="number" min="0" max="1000000000" step=".001" placeholder="5"><small class="v3-sub">Isi 0 untuk pengingat saat stok habis.</small></label>
+ </div></section>
+ <details class="v3-advanced"><summary>Pengaturan tambahan</summary><div class="form-grid">
+ <label>Kode barang<input id="v3SKU" maxlength="80" placeholder="Dibuat otomatis jika kosong"></label>
+ <label>Tanggal mulai stok<input id="v3Base" type="date" required><small class="v3-sub">Pembelian dan penjualan dicatat setelah tanggal ini.</small></label>
  </div></details>
  <section class="v3-stock-box">
- <h3>Apakah sudah ada stok?</h3>
- <label id="v3StockModeField">Pilih keadaan barang Anda<select id="v3StockMode"><option value="none">Belum ada stok — isi nanti</option><option value="new">Sudah beli, tetapi belum dicatat</option><option value="link">Sudah dicatat sebagai pembelian</option><option value="opening">Stok lama yang sudah ada di saldo awal</option></select></label>
- <div id="v3StockLink" class="hidden"><label>Pilih catatan pembelian yang sudah ada<select id="v3ExistingPurchase"></select></label><small class="v3-sub" id="v3LinkHint">Catatan lama dipakai kembali; tidak membuat pengeluaran baru. Isi jumlah barang pada pembelian tersebut.</small></div>
- <div id="v3StockValues" class="form-grid hidden"><label id="v3StockPackModeField">Cara barang dihitung<select id="v3StockPackMode"><option value="unit">Satuan / eceran</option><option value="dus">Dus</option><option value="karton">Karton</option><option value="pak">Pak</option><option value="box">Box</option><option value="lusin">Lusin (12 satuan)</option><option value="kemasan">Kemasan lain</option></select><small class="v3-sub">Pilih dus atau pak jika membeli grosir.</small></label><div id="v3StockPackFields" class="form-grid span-2 hidden"><label><span id="v3StockPackCountLabel">Jumlah kemasan</span><input id="v3StockPackCount" type="number" min="1" max="1000000000" step="1" placeholder="2"></label><label><span id="v3StockPackContentsLabel">Isi tiap kemasan</span><input id="v3StockPackContents" type="number" min=".001" max="1000000000" step=".001" placeholder="24"></label></div>
+ <h3>Stok awal</h3>
+ <fieldset id="v3StockModeField" class="v3-stock-fieldset"><legend>Pilih kondisi stok barang</legend>
+ <select id="v3StockMode" class="hidden" aria-hidden="true" tabindex="-1"><option value="none">Belum ada stok</option><option value="new">Pembelian baru</option><option value="link">Pembelian tercatat</option><option value="opening">Stok dari saldo awal</option></select>
+ <div class="v3-stock-options">
+  <label class="v3-stock-choice" id="v3ChoiceCardNone"><input type="radio" id="v3StockChoiceNone" name="v3StockChoice" value="none" checked><span><b>Belum ada stok</b><small>Catat pembelian nanti</small></span></label>
+  <label class="v3-stock-choice" id="v3ChoiceCardNew"><input type="radio" id="v3StockChoiceNew" name="v3StockChoice" value="new"><span><b>Pembelian baru</b><small>Barang sudah dibeli, belum dicatat</small></span></label>
+  <label class="v3-stock-choice" id="v3ChoiceCardLink"><input type="radio" id="v3StockChoiceLink" name="v3StockChoice" value="link"><span><b>Pembelian tercatat</b><small>Ambil dari transaksi yang ada</small></span></label>
+  <label class="v3-stock-choice" id="v3ChoiceCardOpening"><input type="radio" id="v3StockChoiceOpening" name="v3StockChoice" value="opening"><span><b>Stok dari saldo awal</b><small>Gunakan saldo persediaan lama</small></span></label>
+ </div>
+ </fieldset>
+ <div id="v3StockLink" class="hidden"><label>Pilih pembelian<select id="v3ExistingPurchase"></select></label><small class="v3-sub" id="v3LinkHint">Pembelian lama tidak dicatat ulang.</small></div>
+ <div id="v3StockValues" class="form-grid hidden"><label id="v3StockPackModeField">Kemasan pembelian<select id="v3StockPackMode"><option value="unit">Satuan / eceran</option><option value="dus">Dus</option><option value="karton">Karton</option><option value="pak">Pak</option><option value="box">Box</option><option value="lusin">Lusin (12 satuan)</option><option value="kemasan">Kemasan lain</option></select></label><div id="v3StockPackFields" class="form-grid span-2 hidden"><label><span id="v3StockPackCountLabel">Jumlah kemasan</span><input id="v3StockPackCount" type="number" min="1" max="1000000000" step="1" placeholder="2"></label><label><span id="v3StockPackContentsLabel">Isi tiap kemasan</span><input id="v3StockPackContents" type="number" min=".001" max="1000000000" step=".001" placeholder="24"></label></div>
  <label><span id="v3QtyLabel">Jumlah barang</span><input id="v3OpeningQty" type="number" min="0" max="1000000000" step=".001" placeholder="10"></label>
- <label id="v3ExactCostField" class="span-2 hidden">Total belanja / modal seluruh barang (Rp)<input id="v3OpeningValue" type="number" min="0" max="1000000000000" step="1" placeholder="Contoh: 96000"><small class="v3-sub">Isi total harga beli barang ini. Tidak perlu tahu harga beli per pcs.</small></label>
- <label id="v3UnitCostField">Modal 1 satuan (dihitung otomatis)<input id="v3OpeningUnitCost" type="number" min="0" max="1000000000000" step=".01" placeholder="Otomatis"><small class="v3-sub" id="v3StockUnitCostHelp">Opsional: isi jika Anda sudah tahu harga modal satuan.</small></label>
+ <label id="v3ExactCostField" class="span-2 hidden">Total harga beli (Rp)<input id="v3OpeningValue" type="number" min="0" max="1000000000000" step="1" placeholder="Contoh: 96000"><small class="v3-sub">Modal per satuan dihitung otomatis.</small></label>
+ <label id="v3UnitCostField">Modal per satuan (Rp)<input id="v3OpeningUnitCost" type="number" min="0" max="1000000000000" step=".01" placeholder="Otomatis"><small class="v3-sub" id="v3StockUnitCostHelp">Isi jika mengetahui modal per satuan.</small></label>
  </div>
  <div id="v3StockPayment" class="form-grid hidden"><label>Tanggal beli<input id="v3StockDate" type="date"></label><label>Cara bayar<select id="v3StockMethod"><option value="Tunai">Uang tunai</option><option value="Transfer bank">Transfer bank</option><option value="QRIS">QRIS</option><option value="Dompet digital">Dompet digital</option><option value="credit">Belum bayar (utang pemasok)</option></select></label></div>
  <div id="v3CostSummary" class="v3-calc hidden" aria-live="polite"></div>
- <p class="v3-note" id="v3OpeningNote">Tidak perlu isi harga modal sekarang. Klik Beli stok setelah barang tersedia.</p>
+ <p class="v3-note hidden" id="v3OpeningNote"></p>
  </section>
  <p class="v3-form-error hidden" id="v3ProductError" role="alert"></p>
- <div class="modal-footer"><button class="btn btn-primary" type="submit" id="v3ProductSave">Simpan barang</button></div>
+ </div><footer class="modal-footer v3-product-footer"><button class="btn btn-light" type="button" id="v3CancelProduct">Batal</button><button class="btn btn-primary" type="submit" id="v3ProductSave">Simpan barang</button></footer>
  </form></dialog>
-<script src="/manfin-v3.js?v=3.0.2"></script>
+<script src="/manfin-v3.js?v=3.0.3"></script>
 <script>
 (() => {
   'use strict';
@@ -1459,7 +1529,7 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
     if(!adminNeedsSetup()) return;
     const username=$('setupUsername').value.trim(), password=$('setupPassword').value, confirmPassword=$('setupConfirm').value;
     const fail=message=>{feedback.textContent=message;feedback.className='login-feedback error';};
-    if(!/^[a-zA-Z0-9._-]{3,32}$/.test(username)) return fail('Nama pengguna harus 3–32 karakter: huruf, angka, titik, garis bawah, atau tanda hubung.');
+    if(!/^[a-zA-Z0-9._-]{3,32}$/.test(username)) return fail('Nama pengguna harus 3 sampai 32 karakter: huruf, angka, titik, garis bawah, atau tanda hubung.');
     if(findRegisteredUser(username))return fail('Nama pengguna sudah digunakan.');
     if(password.length<12 || !/[A-Za-z]/.test(password)||!/[0-9]/.test(password))return fail('Kata sandi minimal 12 karakter dengan huruf dan angka.');
     if(password!==confirmPassword)return fail('Konfirmasi kata sandi tidak sama.');
@@ -2802,7 +2872,7 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
         m('Receivable Turnover',p.creditSales,avg('ar'),'Penjualan kredit bersih ÷ rata-rata piutang usaha'),
         m('Payable Turnover',p.creditPurchases,avg('supplierPayables'),'Pembelian persediaan kredit ÷ rata-rata utang pemasok')
       ]},
-      {title:'05 · Pertumbuhan',subtitle:comparable?`Dibandingkan ${fmtDate(previousFrom)} – ${fmtDate(previousTo)} (jumlah hari sama).`:'Belum ada transaksi pembanding pada periode sebelumnya.',items:[
+      {title:'05 · Pertumbuhan',subtitle:comparable?`Dibandingkan ${fmtDate(previousFrom)} sampai ${fmtDate(previousTo)} (jumlah hari sama).`:'Belum ada transaksi pembanding pada periode sebelumnya.',items:[
         growth('Sales Growth',p.income,prior?.income??0),
         growth('Net Profit Growth',p.profit,prior?.profit??0),
         growth('Asset Growth',b.totalAssets,prior?.endBalances.totalAssets??0),
@@ -2826,13 +2896,13 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
       ['Utang pajak penghasilan','taxPayable'],['Pinjaman jangka pendek','shortLoan'],['Total liabilitas lancar','currentLiabilities'],
       ['Pinjaman jangka panjang','longLoan'],['Total liabilitas','totalLiabilities'],['Ekuitas','equity']
     ];
-    const row=(label,x,y,z)=>`<tr><td>${accountHelp(label)}</td>${[x,y,z].map(v=>`<td class="align-right">${v==null?'—':rupiah(v)}</td>`).join('')}</tr>`;
+    const row=(label,x,y,z)=>`<tr><td>${accountHelp(label)}</td>${[x,y,z].map(v=>`<td class="align-right">${v==null?'N/A':rupiah(v)}</td>`).join('')}</tr>`;
     const section=label=>`<tr class="ratio-source-section"><td colspan="4">${escapeHtml(label)}</td></tr>`;
     const flows=[['Penjualan bruto','grossSales'],['Retur penjualan','returns'],['Penjualan bersih','income'],['Penjualan kredit bersih','creditSales'],['Pembelian persediaan kredit','creditPurchases'],['Harga pokok penjualan','cogs'],['Laba kotor','grossProfit'],['Beban operasional','expenses'],['Penyusutan','depreciation'],['Laba operasional','operatingProfit'],['Pendapatan lain-lain','otherIncome'],['EBIT','ebit'],['Beban bunga','interest'],['Laba sebelum pajak','pretax'],['Beban pajak penghasilan','tax'],['Laba bersih','profit']];
     $('ratioSourceRows').innerHTML=section('Saldo akun neraca')+balance.map(([label,k])=>row(label,a[k],b[k],(a[k]+b[k])/2)).join('')+row('Modal kerja bersih',a.currentAssets-a.currentLiabilities,b.currentAssets-b.currentLiabilities,calc.avgWC)+section('Nilai dari transaksi periode')+flows.map(([label,k])=>row(label,null,null,p[k])).join('');
     const negatives=[['Piutang usaha',b.ar],['Piutang lain-lain',b.otherAR],['Persediaan',b.inventory],['Beban dibayar di muka',b.prepaid],['Investasi lancar',b.shortInvestment],['Utang pemasok',b.supplierPayables],['Utang beban',b.otherPayables],['Utang pajak',b.taxPayable],['Aset tetap bersih',b.netFixed]].filter(x=>x[1]<0).map(x=>x[0]);
     const caution=negatives.length?' Periksa akun bersaldo negatif: '+negatives.join(', ')+'.':'';
-    $('ratioDataNote').textContent='Periode '+fmtDate(p.from)+' – '+fmtDate(p.to)+'. N/A berarti pembagi nol/negatif atau riwayat pembanding belum tersedia. Rata-rata dihitung dari saldo awal dan akhir; rasio perputaran tidak disetahunkan.'+caution;
+    $('ratioDataNote').textContent='Periode '+fmtDate(p.from)+' sampai '+fmtDate(p.to)+'. N/A berarti pembagi nol/negatif atau riwayat pembanding belum tersedia. Rata-rata dihitung dari saldo awal dan akhir; rasio perputaran tidak disetahunkan.'+caution;
   }
   function renderAnalysis(){
     const p=periodData(),b=p.endBalances,calc=computeRatioGroups(p);
@@ -2967,9 +3037,9 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
     let r;try{r=v3.rebuild(state);}catch(e){$('v3InventoryNote').textContent=e.message;return}
     const low=r.stocks.filter(s=>s.qty<=s.minimum),stockValue=r.stocks.reduce((t,s)=>t+s.value,0),residual=r.ledger-stockValue;
     $('v3InventoryMetrics').innerHTML=v3Metric('Jenis barang',r.stocks.length,'Barang terdaftar')+v3Metric('Total modal stok',rupiah(stockValue),'Harga beli seluruh sisa barang')+v3Metric('Stok hampir habis',low.length,'Perlu belanja lagi')+v3Metric('Stok di laporan keuangan',rupiah(r.ledger),'Termasuk stok lama yang belum dipasangkan');
-    $('v3InventoryNote').textContent=`Mulai catat stok: ${state.inventoryStartDate?fmtDate(state.inventoryStartDate):'belum diatur'} · Modal barang yang belum terhubung ke daftar barang: ${rupiah(residual)}.`+(residual<0?' Periksa catatan jual/beli lama yang belum dipasangkan ke barang.':' Jika sudah mencatat pembelian, pilih catatan lama saat tambah barang atau melalui Edit transaksi. Jangan catat dua kali.');
+    $('v3InventoryNote').textContent=`Mulai catat stok: ${state.inventoryStartDate?fmtDate(state.inventoryStartDate):'belum diatur'}. Stok belum terhubung: ${rupiah(residual)}.`+(residual<0?' Periksa catatan jual beli yang belum terhubung.':residual>0?' Hubungkan transaksi lama agar stok tidak tercatat dua kali.':'');
     const q=$('v3ProductSearch').value.toLowerCase();
-    $('v3ProductRows').innerHTML=r.stocks.filter(s=>(s.product.name+' '+s.product.sku).toLowerCase().includes(q)).map(s=>`<tr><td><b>${escapeHtml(s.product.name)}</b><small class="v3-sub">${escapeHtml(s.product.sku)}</small></td><td><b>${v3Fmt(s.qty)} ${escapeHtml(s.product.unit)}</b>${s.qty<=s.minimum?'<small class="v3-status warn">Stok menipis</small>':''}</td><td>${rupiah(Math.round(s.average))}${s.qty>0&&s.value===0?'<small class="v3-status warn">Modal Rp0 — periksa catatan beli</small>':''}</td><td>${rupiah(s.product.sellingPrice)}</td><td>${rupiah(s.value)}</td><td class="v3-buttons">${v3Button('purchase',s.product.id,'Beli stok')}${v3Button('sale',s.product.id,'Jual')}${v3Button('edit-product',s.product.id,'Edit')}${v3Button('delete-product',s.product.id,'Hapus')}</td></tr>`).join('')||'<tr><td colspan="6" class="empty-cell">Belum ada barang. Klik Tambah barang untuk mulai.</td></tr>';
+    $('v3ProductRows').innerHTML=r.stocks.filter(s=>(s.product.name+' '+s.product.sku).toLowerCase().includes(q)).map(s=>`<tr><td><b>${escapeHtml(s.product.name)}</b><small class="v3-sub">${escapeHtml(s.product.sku)}</small></td><td><b>${v3Fmt(s.qty)} ${escapeHtml(s.product.unit)}</b>${s.qty<=s.minimum?'<small class="v3-status warn">Stok menipis</small>':''}</td><td>${rupiah(Math.round(s.average))}${s.qty>0&&s.value===0?'<small class="v3-status warn">Periksa modal Rp0</small>':''}</td><td>${rupiah(s.product.sellingPrice)}</td><td>${rupiah(s.value)}</td><td class="v3-buttons">${v3Button('purchase',s.product.id,'Beli stok')}${v3Button('sale',s.product.id,'Jual')}${v3Button('edit-product',s.product.id,'Edit')}${v3Button('delete-product',s.product.id,'Hapus')}</td></tr>`).join('')||'<tr><td colspan="6" class="empty-cell">Belum ada barang. Klik Tambah barang untuk mulai.</td></tr>';
     const map=new Map(r.stocks.map(s=>[s.product.id,s.product]));
     $('v3MovementRows').innerHTML=[...r.transactions].filter(t=>t.productId).sort((a,b)=>b.date.localeCompare(a.date)||b.createdAt-a.createdAt).map(t=>`<tr><td>${fmtDate(t.date)}</td><td>${escapeHtml(map.get(t.productId)?.name||'-')}</td><td>${escapeHtml(txLabel(t.type))}</td><td>${v3.sale.includes(t.type)?'−':'+'}${v3Fmt(t.quantity)}${t.pack?`<small class="v3-sub">${v3Fmt(t.pack.count)} ${escapeHtml(t.pack.name)} × ${v3Fmt(t.pack.contents)}</small>`:''}</td><td>${rupiah(t.amount)}</td><td>${rupiah(t.hpp||0)}</td></tr>`).join('')||'<tr><td colspan="6" class="empty-cell">Belum ada mutasi stok produk.</td></tr>';
     const today=v3Today(),urgent=d=>['warn','danger'].includes(v3.dueStatus(d,today)[1]),known=r.debts.filter(d=>d.tracked),ar=known.filter(d=>d.tx.type==='sale_credit').reduce((n,d)=>n+d.remaining,0),ap=known.filter(d=>d.tx.type!=='sale_credit').reduce((n,d)=>n+d.remaining,0),num=known.filter(urgent).length,legacy=r.debts.filter(d=>!d.tracked).length;
@@ -3013,16 +3083,19 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
     $('v3StockDate').value=v3Today();$('v3ExistingPurchase').innerHTML='<option value="">Pilih pembelian...</option>'+v3.purchaseCandidates(state).map(t=>`<option value="${escapeHtml(t.id)}">${fmtDate(t.date)} · ${escapeHtml(t.description||'Pembelian')} · ${rupiah(t.amount)}</option>`).join('');
     v3ProductMode();$('v3ProductModal').showModal();
   }
+  const v3StockChoices=[['none','None'],['new','New'],['link','Link'],['opening','Opening']];
+  function v3SyncStockChoice(mode){for(const [value,suffix] of v3StockChoices){$('v3StockChoice'+suffix).checked=mode===value;$('v3ChoiceCard'+suffix).classList.toggle('is-selected',mode===value);}}
+  function v3ChangeStockMode(){for(const id of ['v3OpeningQty','v3OpeningUnitCost','v3OpeningValue','v3ExistingPurchase'])$(id).value='';v3PackReset('v3Stock');v3StockPriceBasis='total';v3FormError('v3ProductError');v3ProductMode();}
   function v3ProductMode(){
     const edit=Boolean($('v3ProductID').value),mode=edit?'opening':$('v3StockMode').value;
-    v3Show('v3StockModeField',!edit);v3Show('v3StockValues',mode!=='none');v3Show('v3StockLink',mode==='link');v3Show('v3UnitCostField',mode!=='link');v3Show('v3ExactCostField',mode==='opening'||mode==='new');v3Show('v3StockPayment',mode==='new');v3Show('v3CostSummary',mode!=='none');
+    v3SyncStockChoice(mode);v3Show('v3StockModeField',!edit);v3Show('v3OpeningNote',edit||mode!=='none');v3Show('v3StockValues',mode!=='none');v3Show('v3StockLink',mode==='link');v3Show('v3UnitCostField',mode!=='link');v3Show('v3ExactCostField',mode==='opening'||mode==='new');v3Show('v3StockPayment',mode==='new');v3Show('v3CostSummary',mode!=='none');
     const packed=v3PackUI('v3Stock',mode!=='none',$('v3Unit').value,'v3OpeningQty');
-    $('v3OpeningUnitCost').readOnly=packed||mode==='link';$('v3StockUnitCostHelp').textContent=packed?'Dihitung dari total belanja dibagi seluruh isi kemasan.':'Dihitung dari total belanja; boleh diisi jika tahu modal satuan.';
+    $('v3OpeningUnitCost').readOnly=packed||mode==='link';$('v3StockUnitCostHelp').textContent=packed?'Dihitung dari total belanja.':'Otomatis, atau isi jika sudah diketahui.';
     $('v3OpeningQty').required=mode==='new'||mode==='link';$('v3ExistingPurchase').required=mode==='link';$('v3StockDate').required=mode==='new';
-    $('v3QtyLabel').textContent=mode==='link'?'Jumlah barang pada pembelian itu':mode==='opening'?'Jumlah barang pada tanggal mulai stok':'Jumlah barang yang dibeli';
-    const notes={none:'Belum ada stok? Simpan barang dahulu, lalu gunakan tombol Beli stok saat belanja barang.',new:'Akan membuat satu catatan pembelian dan menambah stok. Pilih ini hanya jika pembelian tersebut belum pernah dicatat.',link:'Gunakan catatan pembelian yang sudah ada — tidak ada pengeluaran tambahan. Jika ada penjualan lama, hubungkan juga melalui Edit transaksi.',opening:'Gunakan hanya untuk barang yang nilainya sudah tercatat pada tanggal mulai stok. Tidak membuat pembelian atau jurnal baru.'};
-    $('v3OpeningNote').textContent=edit?'Stok saat ini berubah melalui Beli stok / Jual. Bagian ini hanya untuk memperbaiki stok lama pada tanggal mulai; perubahan akan menghitung ulang HPP.':notes[mode];
-    $('v3LinkHint').textContent=v3.purchaseCandidates(state).length?'Pilih pembelian yang belum dipasangkan ke barang.':'Belum ada pembelian yang bisa dipilih setelah tanggal mulai stok. Jika stok sudah masuk saldo awal, pilih opsi stok lama. Jangan mencatat ulang pembelian yang sama.';
+    $('v3QtyLabel').textContent=mode==='link'?'Jumlah barang dari pembelian':mode==='opening'?'Jumlah stok awal':'Jumlah barang dibeli';
+    const notes={none:'',new:'Pembelian ini akan menambah stok dan tercatat sebagai transaksi baru.',link:'Pembelian lama tidak dicatat ulang. Jika ada penjualan lama, hubungkan melalui Edit transaksi.',opening:'Gunakan nilai persediaan yang sudah tercatat dalam saldo awal. Tidak membuat jurnal baru.'};
+    $('v3OpeningNote').textContent=edit?'Ubah stok berjalan melalui Beli stok atau Jual. Perubahan stok awal menghitung ulang HPP.':notes[mode];
+    $('v3LinkHint').textContent=v3.purchaseCandidates(state).length?'Pilih pembelian yang belum terhubung dengan barang.':'Belum ada pembelian yang dapat dipilih. Gunakan stok dari saldo awal jika sudah tercatat di sana.';
     v3ProductCalc();
   }
   function v3ProductCalc(source){
@@ -3037,7 +3110,7 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
         else if(source==='total'||source==='qty'||source==='pack'||source==='mode')$('v3OpeningUnitCost').value=q&&$('v3OpeningValue').value!==''?Math.round(Number($('v3OpeningValue').value)/q*100)/100:'';
       }
       const value=Number($('v3OpeningValue').value),price=number($('v3Price').value);
-      let html=`<div class="v3-calc-grid"><div><span>Total modal barang</span><b>${rupiah(value)}</b></div><div><span>Modal rata-rata 1 satuan</span><b>${q?'Rp '+v3Fmt(value/q):'—'}</b></div><div><span>Selisih harga jual &amp; modal per satuan</span><b>${q?rupiah(Math.round(price-value/q)):'—'}</b></div></div>`;
+      let html=`<div class="v3-calc-grid"><div><span>Total modal barang</span><b>${rupiah(value)}</b></div><div><span>Modal per satuan</span><b>${q?'Rp '+v3Fmt(value/q):'N/A'}</b></div><div><span>Laba kotor per satuan</span><b>${q?rupiah(Math.round(price-value/q)):'N/A'}</b></div></div>`;
       if(mode==='opening'){const available=Math.max(0,v3.ledgerInventory(state,$('v3Base').value)-(state.products||[]).filter(p=>p.id!==$('v3ProductID').value).reduce((n,p)=>n+Number(p.openingValue||0),0));html+=`<small>Nilai stok lama yang masih dapat digunakan: ${rupiah(available)}.</small>`;}
       box.innerHTML=html;box.classList.toggle('warning',q>0&&value===0);
       if(q>0&&value===0)box.innerHTML+='<small>Modal belum diisi. HPP bisa menjadi Rp0. Isi harga beli yang sebenarnya.</small>';
@@ -3136,9 +3209,9 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
     const w=window.open('','_blank');if(!w){download((credit?'Invoice-':'Nota-')+String(t.ref||t.id).replace(/[^a-zA-Z0-9_-]/g,'_')+'.html',doc,'text/html');toast('Dokumen diunduh. Buka dan pilih Cetak / Simpan PDF.');return;}w.opener=null;w.document.open();w.document.write(doc);w.document.close();
   }
   function v3Init(){
-    $('v3AddProduct').addEventListener('click',()=>v3OpenProduct());$('v3CloseProduct').addEventListener('click',()=>$('v3ProductModal').close());$('v3ProductForm').addEventListener('submit',v3SaveProduct);
+    $('v3AddProduct').addEventListener('click',()=>v3OpenProduct());$('v3CloseProduct').addEventListener('click',()=>$('v3ProductModal').close());$('v3CancelProduct').addEventListener('click',()=>$('v3ProductModal').close());$('v3ProductForm').addEventListener('submit',v3SaveProduct);
     $('v3NewInvoice').addEventListener('click',()=>openTransaction());for(const id of ['v3ProductSearch','v3InvoiceSearch','v3BillFilter'])$(id).addEventListener(id==='v3BillFilter'?'change':'input',v3Render);
-    $('v3StockMode').addEventListener('change',()=>{for(const id of ['v3OpeningQty','v3OpeningUnitCost','v3OpeningValue','v3ExistingPurchase'])$(id).value='';v3PackReset('v3Stock');v3StockPriceBasis='total';v3FormError('v3ProductError');v3ProductMode();});
+    $('v3StockMode').addEventListener('change',v3ChangeStockMode);for(const [value,suffix] of v3StockChoices){$('v3StockChoice'+suffix).addEventListener('change',()=>{if(!$('v3StockChoice'+suffix).checked)return;$('v3StockMode').value=value;v3ChangeStockMode();});}
     for(const [id,source] of [['v3OpeningQty','qty'],['v3OpeningUnitCost','unit'],['v3OpeningValue','total'],['v3Price','price'],['v3Base','date'],['v3ExistingPurchase','link']])$(id).addEventListener(id==='v3ExistingPurchase'?'change':'input',()=>{v3FormError('v3ProductError');v3ProductCalc(source);});
     $('v3StockPackMode').addEventListener('change',()=>{v3FormError('v3ProductError');const on=v3PackUI('v3Stock',true,$('v3Unit').value,'v3OpeningQty');$('v3OpeningUnitCost').readOnly=on||$('v3StockMode').value==='link';if(on){v3StockPriceBasis='total';$('v3StockPackCount').value=1;if($('v3StockPackMode').value!=='lusin')$('v3StockPackContents').value='';v3PackCalc('v3Stock','v3OpeningQty','v3ProductError');}v3ProductMode();v3ProductCalc('pack');});
     for(const id of ['v3StockPackCount','v3StockPackContents'])$(id).addEventListener('input',()=>{v3FormError('v3ProductError');v3PackCalc('v3Stock','v3OpeningQty','v3ProductError');v3ProductCalc('pack');});
@@ -3372,7 +3445,7 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
   function renderPresence(){
     const list=$('presenceList'),meta=$('presenceMeta');
     if(!presenceSnapshot){
-      for(const id of ['presenceOnlineCount','presenceOfflineCount','presenceUnknownCount'])$(id).textContent='—';
+      for(const id of ['presenceOnlineCount','presenceOfflineCount','presenceUnknownCount'])$(id).textContent='N/A';
       meta.dataset.error=String(presenceError);
       meta.textContent=presenceError?'Status belum tersedia. Coba perbarui kembali.':'Menunggu data server…';
       list.innerHTML='<div class="presence-empty">'+(presenceError?'Status belum tersedia. Coba perbarui kembali.':'Memuat status pengguna…')+'</div>';
